@@ -589,31 +589,59 @@ footer p{font-size:12.5px;color:var(--texto-2);max-width:86ch}
 footer p + p{margin-top:12px}
 footer b{color:var(--marfil);font-weight:500}
 
-/* ---------- En terreno (historias) ---------- */
-.st-wrap{display:grid;gap:28px;align-items:start}
-@media (min-width:900px){.st-wrap{grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:48px}}
-.st{position:relative;aspect-ratio:9/16;max-width:380px;width:100%;border-radius:22px;overflow:hidden;background:#000;border:1px solid var(--linea-fuerte);box-shadow:0 30px 80px rgba(0,0,0,.6);outline:none;margin-inline:auto}
-.st:focus-visible{box-shadow:0 0 0 2px var(--plata-clara)}
-.st-f{position:absolute;inset:0;margin:0;opacity:0;transition:opacity .5s ease;display:flex;align-items:center;justify-content:center}
-.st-f.on{opacity:1;z-index:1}
-.st-f img{width:100%;height:100%;object-fit:cover}
-.st-f img.tv{height:auto;object-fit:contain}
-.st-f.on img{animation:stzoom 6s ease-out both}
-@keyframes stzoom{from{transform:scale(1.06)}to{transform:scale(1)}}
-.st-f figcaption{position:absolute;left:0;right:0;bottom:0;padding:70px 20px 22px;background:linear-gradient(transparent,rgba(0,0,0,.88));font-size:14.5px;line-height:1.5;color:var(--marfil)}
-.st-f figcaption b{display:block;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--plata);margin-bottom:4px;font-weight:600}
-.st-bars{position:absolute;top:12px;left:12px;right:12px;display:flex;gap:5px;z-index:3}
-.st-bars i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.28);overflow:hidden;position:relative}
-.st-bars i::after{content:"";position:absolute;inset:0;background:#fff;transform:scaleX(var(--p,0));transform-origin:left}
-.st-nav{position:absolute;top:0;bottom:90px;width:42%;z-index:2;background:none;border:0;cursor:pointer;padding:0}
-.st-nav.prev{left:0}.st-nav.next{right:0}
-.st-pausa{position:absolute;top:26px;right:14px;z-index:3;background:rgba(0,0,0,.45);color:#fff;border:0;border-radius:50%;width:34px;height:34px;font-size:11px;cursor:pointer;letter-spacing:-2px}
-.st-lista{list-style:none;margin:0;padding:0;display:grid;gap:2px;border-top:1px solid var(--linea)}
-.st-lista button{width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--linea);color:var(--texto-2);font:inherit;font-size:clamp(18px,2.2vw,26px);font-family:var(--serif);padding:16px 4px;cursor:pointer;display:flex;gap:18px;align-items:baseline;transition:color .25s,padding .25s}
-.st-lista button span{font-family:var(--sans);font-size:11px;letter-spacing:.2em;color:var(--plata)}
-.st-lista button:hover,.st-lista button[aria-current="true"]{color:var(--marfil);padding-left:12px}
-@media (max-width:899px){.st-lista{display:none}}
+/* ---------- Prensa ---------- */
+.pr-wrap{display:grid;gap:30px;align-items:center}
+@media (min-width:1000px){.pr-wrap{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:44px}.pr-wrap .logros{grid-template-columns:1fr;margin:0}}
+.tv{margin:0;perspective:1200px}
+.tv-pantalla{position:relative;border-radius:16px;overflow:hidden;background:#000;border:10px solid #111;box-shadow:0 0 0 1px var(--linea-fuerte),0 40px 90px rgba(0,0,0,.7);transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out;will-change:transform}
+.tv-pantalla img{display:block;width:100%;height:auto;aspect-ratio:1200/672;object-fit:cover}
+.tv-brillo{position:absolute;inset:0;background:radial-gradient(600px circle at var(--gx,30%) var(--gy,0%),rgba(255,255,255,.14),transparent 45%);pointer-events:none;mix-blend-mode:screen}
+.tv-vivo{position:absolute;top:14px;left:14px;display:flex;align-items:center;gap:7px;background:rgba(0,0,0,.6);backdrop-filter:blur(6px);color:#fff;font-size:10.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;padding:6px 11px;border-radius:999px}
+.tv-vivo i{width:8px;height:8px;border-radius:50%;background:var(--alerta);animation:vivo 1.6s ease-in-out infinite}
+@keyframes vivo{0%,100%{opacity:1;box-shadow:0 0 0 0 rgba(239,68,68,.6)}50%{opacity:.5;box-shadow:0 0 0 7px rgba(239,68,68,0)}}
+.tv figcaption{margin-top:16px;font-size:14px;color:var(--texto-2)}
+.tv figcaption b{display:block;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--plata);margin-bottom:3px;font-weight:600}
 
+/* ---------- Ruta del proceso ---------- */
+.rt .nota-g{margin-top:18px}
+.rt{position:relative}
+.rt-barra{position:relative;height:2px;background:var(--linea-fuerte);margin:0 4% 0;top:23px}
+.rt-fill{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--marfil);transition:width .6s cubic-bezier(.2,.7,.2,1)}
+.rt-nodos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,1fr);position:relative}
+.rt-nodos button{width:100%;background:none;border:0;color:var(--texto-2);font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:10px;padding:0 2px;text-align:center}
+.rt-n{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-size:12px;letter-spacing:.08em;background:var(--fondo);border:1px solid var(--linea-fuerte);transition:all .35s}
+.rt-l{font-size:11.5px;letter-spacing:.06em;line-height:1.35;transition:color .3s}
+.rt-nodos button:hover .rt-n{border-color:var(--plata-clara);color:var(--marfil)}
+.rt-nodos button.hecho .rt-n{background:#222;color:var(--marfil);border-color:var(--plata)}
+.rt-nodos button[aria-selected="true"] .rt-n{background:var(--marfil);color:#0a0a0a;border-color:var(--marfil);transform:scale(1.12);box-shadow:0 0 0 6px rgba(255,255,255,.07)}
+.rt-nodos button[aria-selected="true"] .rt-l{color:var(--marfil)}
+.rt-panel{margin-top:34px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:start;border:1px solid var(--linea);border-radius:18px;padding:30px;background:linear-gradient(160deg,#151515,#0c0c0c)}
+.rt-num{font-family:var(--serif);font-size:clamp(64px,9vw,120px);line-height:.8;color:transparent;-webkit-text-stroke:1px var(--plata)}
+.rt-txt h3{font-family:var(--serif);font-weight:400;font-size:clamp(26px,3vw,36px);margin:0 0 16px}
+.rt-cols{display:grid;gap:20px}
+@media (min-width:760px){.rt-cols{grid-template-columns:1fr 1fr;gap:32px}}
+.rt-k{display:block;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--plata);margin-bottom:6px}
+.rt-cols p{margin:0;font-size:15px;line-height:1.65;color:var(--plata-clara)}
+.rt-nav{display:flex;gap:10px;margin-top:22px}
+.rt-nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--linea-fuerte);background:none;color:var(--marfil);font-size:17px;cursor:pointer;transition:all .2s}
+.rt-nav button:hover:not(:disabled){background:var(--marfil);color:#0a0a0a}
+.rt-nav button:disabled{opacity:.3;cursor:default}
+.rt-txt.cambia{animation:rtin .45s ease both}
+@keyframes rtin{from{opacity:0;transform:translateX(16px)}to{opacity:1;transform:none}}
+@media (max-width:759px){
+  .rt-barra{display:none}
+  .rt-nodos{display:flex;overflow-x:auto;gap:8px;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:-18px;padding:4px 18px 8px}
+  .rt-nodos::-webkit-scrollbar{display:none}
+  .rt-nodos li{flex:0 0 auto;scroll-snap-align:start}
+  .rt-nodos button{flex-direction:row;border:1px solid var(--linea-fuerte);border-radius:999px;padding:5px 14px 5px 5px;gap:8px}
+  .rt-n{width:30px;height:30px;font-size:11px}
+  .rt-nodos button[aria-selected="true"]{border-color:var(--marfil)}
+  .rt-nodos button[aria-selected="true"] .rt-n{transform:none;box-shadow:none}
+  .rt-l{white-space:nowrap}
+  .rt-panel{grid-template-columns:1fr;padding:22px;gap:6px;margin-top:18px}
+  .rt-num{font-size:56px}
+}
+@media (prefers-reduced-motion:reduce){.rt-txt.cambia{animation:none}.rt-fill{transition:none}}
 .logros{list-style:none;margin:0 0 34px;padding:0;display:grid;gap:1px;background:var(--linea);border:1px solid var(--linea);border-radius:14px;overflow:hidden}
 @media (min-width:760px){.logros{grid-template-columns:repeat(3,1fr)}}
 .logros li{background:var(--fondo);padding:20px 22px;display:flex;flex-direction:column;gap:6px;transition:background .3s}
@@ -652,8 +680,6 @@ footer b{color:var(--marfil);font-weight:500}
 .tk-frame iframe{width:100%;height:100%;border:0}
 .tk-cerrar{position:absolute;top:-6px;right:-6px;transform:translate(40%,-40%);z-index:2;width:40px;height:40px;border-radius:50%;border:0;background:var(--marfil);color:#0a0a0a;font-size:16px;cursor:pointer}
 .tk-ext{color:var(--plata-clara);font-size:12px;letter-spacing:.16em;text-transform:uppercase}
-.st-f.tvf::before{content:"";position:absolute;inset:-40px;background:url(img/terreno-telemedellin.jpg) center/cover;filter:blur(28px) brightness(.45)}
-.st-f.tvf img{position:relative}
 @media (max-width:699px){
   .tk-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:-18px;padding:4px 18px 14px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
   .tk-grid::-webkit-scrollbar{display:none}
@@ -662,7 +688,7 @@ footer b{color:var(--marfil);font-weight:500}
   .tk-filtros::-webkit-scrollbar{display:none}
   .tk-filtros button{white-space:nowrap}
 }
-@media (prefers-reduced-motion:reduce){.st-f.on img,.tk-grid li.entra{animation:none}}
+@media (prefers-reduced-motion:reduce){.tk-grid li.entra,.tv-vivo i{animation:none}.tv{transform:none!important}}
 </style>
 <script type="application/ld+json">
 {
@@ -849,6 +875,32 @@ footer b{color:var(--marfil);font-weight:500}
   </div>
 </section>
 
+<section class="sec-m fade-in" id="ruta">
+  <span class="rot">El proceso</span>
+  <div class="cuerpo">
+    <header>
+      <h2>Su proceso penal, <em>paso a paso.</em></h2>
+      <p class="entrada">Toque cada etapa para ver qué pasa en ella y qué hace la firma por usted. Puede usar las flechas del teclado.</p>
+    </header>
+    <div class="rt">
+      <div class="rt-barra"><span class="rt-fill" id="rt-fill"></span></div>
+      <ol class="rt-nodos" role="tablist" aria-label="Etapas del proceso penal"><li><button type="button" role="tab" id="rt-t0" aria-controls="rt-p" aria-selected="true" tabindex="0" data-i="0"><span class="rt-n">01</span><span class="rt-l">Noticia criminal</span></button></li><li><button type="button" role="tab" id="rt-t1" aria-controls="rt-p" aria-selected="false" tabindex="-1" data-i="1"><span class="rt-n">02</span><span class="rt-l">Indagación</span></button></li><li><button type="button" role="tab" id="rt-t2" aria-controls="rt-p" aria-selected="false" tabindex="-1" data-i="2"><span class="rt-n">03</span><span class="rt-l">Audiencias preliminares</span></button></li><li><button type="button" role="tab" id="rt-t3" aria-controls="rt-p" aria-selected="false" tabindex="-1" data-i="3"><span class="rt-n">04</span><span class="rt-l">Acusación</span></button></li><li><button type="button" role="tab" id="rt-t4" aria-controls="rt-p" aria-selected="false" tabindex="-1" data-i="4"><span class="rt-n">05</span><span class="rt-l">Audiencia preparatoria</span></button></li><li><button type="button" role="tab" id="rt-t5" aria-controls="rt-p" aria-selected="false" tabindex="-1" data-i="5"><span class="rt-n">06</span><span class="rt-l">Juicio oral</span></button></li><li><button type="button" role="tab" id="rt-t6" aria-controls="rt-p" aria-selected="false" tabindex="-1" data-i="6"><span class="rt-n">07</span><span class="rt-l">Sentencia y recursos</span></button></li></ol>
+      <div class="rt-panel" id="rt-p" role="tabpanel" aria-live="polite">
+        <div class="rt-num" id="rt-num">01</div>
+        <div class="rt-txt">
+          <h3 id="rt-tit">Noticia criminal</h3>
+          <div class="rt-cols">
+            <div><span class="rt-k">Qué pasa</span><p id="rt-q">Todo empieza con una denuncia, una querella o una captura.</p></div>
+            <div><span class="rt-k">Qué hacemos</span><p id="rt-f">Revisamos los hechos con usted y lo preparamos antes de cualquier citación o entrevista.</p></div>
+          </div>
+          <div class="rt-nav"><button type="button" id="rt-prev" aria-label="Etapa anterior">&#8592;</button><button type="button" id="rt-next" aria-label="Etapa siguiente">&#8594;</button></div>
+        </div>
+      </div>
+      <p class="nota-g">Esquema general del procedimiento de la Ley 906 de 2004. En cualquier etapa puede haber un preacuerdo o una terminación anticipada.</p>
+    </div>
+  </div>
+</section>
+
 <section class="sec-m fade-in" id="extincion">
   <span class="rot">Extinción de dominio</span>
   <div class="cuerpo">
@@ -974,34 +1026,26 @@ footer b{color:var(--marfil);font-weight:500}
   </div>
 </section>
 
-<section class="sec-m fade-in" id="terreno">
-  <span class="rot">En terreno</span>
+<section class="sec-m fade-in" id="prensa">
+  <span class="rot">En medios</span>
   <div class="cuerpo">
     <header>
-      <h2>Donde está el caso, <em>allí está la firma.</em></h2>
-      <p class="entrada">Audiencias, cárceles, fiscalías y medios. Toque la historia para avanzar o deje que corra sola.</p>
+      <h2>La firma, <em>en la prensa nacional.</em></h2>
+      <p class="entrada">Nuestro director ha sido invitado como abogado penalista a hablar de casos de interés público.</p>
     </header>
-    <ul class="logros" aria-label="Prensa y logros de la firma">
-      <li><span class="lg-k">Prensa nacional</span><span class="lg-v">Hemos salido en <b>Noticias Telemedellín</b> y en <b>El Colombiano</b>.</span></li>
-      <li><span class="lg-k">Estados Unidos</span><span class="lg-v">Hemos recuperado dinero de clientes en reclamaciones ante <b>The Financial Commission</b>.</span></li>
-      <li><span class="lg-k">En todo el país</span><span class="lg-v">Audiencias en Medellín, Bogotá, Cali, la Costa y el sur del país.</span></li>
-    </ul>
-    <div class="st-wrap">
-      <div class="st" id="st" tabindex="0" aria-roledescription="carrusel" aria-label="Historias de la firma en terreno">
-        <div class="st-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-        <figure class="st-f on tvf" data-t="Noticias Telemedellín"><img src="img/terreno-telemedellin.jpg" alt="Juan Pablo Rincón como abogado penalista invitado en Noticias Telemedellín" width="720" height="589" loading="lazy" decoding="async" class="tv"><figcaption><b>En medios</b>Invitado como abogado penalista en Noticias Telemedellín.</figcaption></figure>
-        <figure class="st-f" data-t="Bogotá"><img src="img/terreno-bogota.jpg" alt="Juan Pablo Rincón en el Aeropuerto Internacional El Dorado, Bogotá" width="600" height="1067" loading="lazy" decoding="async"><figcaption><b>Bogotá</b>Jornada jurídica: audiencias en Paloquemao y diligencias de extinción de dominio.</figcaption></figure>
-        <figure class="st-f" data-t="Itagüí"><img src="img/terreno-itagui.jpg" alt="Juan Pablo Rincón frente a la Cárcel de máxima seguridad de Itagüí" width="600" height="1067" loading="lazy" decoding="async"><figcaption><b>Itagüí</b>Visita a clientes en la Cárcel de máxima seguridad.</figcaption></figure>
-        <figure class="st-f" data-t="Despacho"><img src="img/terreno-despacho.jpg" alt="Juan Pablo Rincón en el despacho" width="576" height="1024" loading="lazy" decoding="async"><figcaption><b>Medellín</b>En el despacho.</figcaption></figure>
-        <button type="button" class="st-nav prev" aria-label="Historia anterior"></button>
-        <button type="button" class="st-nav next" aria-label="Historia siguiente"></button>
-        <button type="button" class="st-pausa" aria-label="Pausar">&#10074;&#10074;</button>
-      </div>
-      <ul class="st-lista" aria-label="Ir a una historia">
-        <li><button type="button" data-i="0" aria-current="true"><span>01</span>Noticias Telemedellín</button></li>
-        <li><button type="button" data-i="1"><span>02</span>Jornada en Bogotá</button></li>
-        <li><button type="button" data-i="2"><span>03</span>Cárcel de Itagüí</button></li>
-        <li><button type="button" data-i="3"><span>04</span>El despacho</button></li>
+    <div class="pr-wrap">
+      <figure class="tv" id="tv">
+        <div class="tv-pantalla">
+          <img src="img/prensa-telemedellin.jpg" alt="Juan Pablo Rincón, abogado penalista, en vivo en Noticias Telemedellín" width="1200" height="672" loading="lazy" decoding="async">
+          <span class="tv-vivo" aria-hidden="true"><i></i>En vivo</span>
+          <span class="tv-brillo" aria-hidden="true"></span>
+        </div>
+        <figcaption><b>Noticias Telemedellín</b> Juan Pablo Rincón, abogado penalista, invitado en directo desde Medellín.</figcaption>
+      </figure>
+      <ul class="logros" aria-label="Prensa y logros de la firma">
+        <li><span class="lg-k">Prensa nacional</span><span class="lg-v">Hemos salido en <b>Noticias Telemedellín</b> y en <b>El Colombiano</b>.</span></li>
+        <li><span class="lg-k">Estados Unidos</span><span class="lg-v">Hemos recuperado dinero de clientes en reclamaciones ante <b>The Financial Commission</b>.</span></li>
+        <li><span class="lg-k">En todo el país</span><span class="lg-v">Audiencias en Medellín, Bogotá, Cali, la Costa y el sur del país.</span></li>
       </ul>
     </div>
   </div>
@@ -1482,33 +1526,34 @@ footer b{color:var(--marfil);font-weight:500}
   armar();
 })();
 
-/* ---- Historias en terreno ---- */
+/* ---- Prensa: televisor con inclinación ---- */
 (function(){
-  var st=document.getElementById('st');if(!st)return;
-  var fs=st.querySelectorAll('.st-f'),bars=st.querySelectorAll('.st-bars i'),lis=document.querySelectorAll('.st-lista button');
-  var i=0,t0=0,acum=0,D=6000,pausa=false,visible=false,raf;
-  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function ir(n){i=(n+fs.length)%fs.length;acum=0;t0=performance.now();
-    fs.forEach(function(f,k){f.classList.toggle('on',k===i)});
-    bars.forEach(function(b,k){b.style.setProperty('--p',k<i?1:0)});
-    lis.forEach(function(b,k){b.setAttribute('aria-current',k===i?'true':'false')});}
-  function tick(now){
-    if(!pausa&&visible&&!reduce){var p=(acum+now-t0)/D;bars[i].style.setProperty('--p',Math.min(p,1));if(p>=1)ir(i+1);}
-    else{t0=now;}
-    raf=requestAnimationFrame(tick);}
-  function setP(v){if(v&&!pausa){acum+=performance.now()-t0;}else if(!v&&pausa){t0=performance.now();}pausa=v;
-    var b=st.querySelector('.st-pausa');b.innerHTML=v?'&#9654;':'&#10074;&#10074;';b.setAttribute('aria-label',v?'Reanudar':'Pausar');}
-  st.querySelector('.prev').onclick=function(){ir(i-1)};
-  st.querySelector('.next').onclick=function(){ir(i+1)};
-  st.querySelector('.st-pausa').onclick=function(){setP(!pausa)};
-  lis.forEach(function(b){b.onclick=function(){ir(+b.dataset.i)}});
-  st.addEventListener('keydown',function(e){if(e.key==='ArrowRight')ir(i+1);if(e.key==='ArrowLeft')ir(i-1);if(e.key===' '){e.preventDefault();setP(!pausa)}});
-  var x0=null;st.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
-  st.addEventListener('touchend',function(e){if(x0==null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)ir(dx<0?i+1:i-1);x0=null});
-  st.addEventListener('mouseenter',function(){if(matchMedia('(hover:hover)').matches)setP(true)});
-  st.addEventListener('mouseleave',function(){if(matchMedia('(hover:hover)').matches)setP(false)});
-  if('IntersectionObserver' in window){new IntersectionObserver(function(e){visible=e[0].isIntersecting;t0=performance.now()},{threshold:.35}).observe(st);}else visible=true;
-  ir(0);raf=requestAnimationFrame(tick);
+  var tv=document.getElementById('tv');if(!tv)return;var p=tv.querySelector('.tv-pantalla');
+  if(!(window.matchMedia&&matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches))return;
+  tv.addEventListener('pointermove',function(e){var r=p.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+    p.style.setProperty('--ry',((x-.5)*8)+'deg');p.style.setProperty('--rx',((.5-y)*6)+'deg');
+    p.style.setProperty('--gx',(x*100)+'%');p.style.setProperty('--gy',(y*100)+'%');});
+  tv.addEventListener('pointerleave',function(){p.style.setProperty('--ry','0deg');p.style.setProperty('--rx','0deg')});
+})();
+
+/* ---- Ruta del proceso penal ---- */
+(function(){
+  var D=[{"t": "Noticia criminal", "q": "Todo empieza con una denuncia, una querella o una captura.", "f": "Revisamos los hechos con usted y lo preparamos antes de cualquier citación o entrevista."}, {"t": "Indagación", "q": "La Fiscalía recoge elementos para saber si hubo delito y quién lo cometió. Muchas veces usted todavía no ha sido llamado.", "f": "Empezamos a reunir nuestras propias pruebas desde ya: testigos, documentos, peritajes."}, {"t": "Audiencias preliminares", "q": "Si hubo captura, en menos de 36 horas: legalización de la captura, imputación de cargos y solicitud de medida de aseguramiento.", "f": "Discutimos la legalidad de la captura y nos oponemos a la detención cuando no procede."}, {"t": "Acusación", "q": "La Fiscalía presenta el escrito de acusación y descubre las pruebas que usará en el juicio.", "f": "Revisamos la acusación, alegamos nulidades y evaluamos con usted si conviene un preacuerdo."}, {"t": "Audiencia preparatoria", "q": "El juez decide qué pruebas se practicarán en el juicio.", "f": "Pedimos nuestras pruebas y solicitamos excluir las que se obtuvieron de forma ilegal."}, {"t": "Juicio oral", "q": "Se practican las pruebas frente al juez, se interroga a los testigos y se presentan los alegatos.", "f": "Defendemos la teoría del caso, contrainterrogamos y alegamos para la absolución."}, {"t": "Sentencia y recursos", "q": "El juez anuncia el sentido del fallo y lee la sentencia. Se puede apelar y, en algunos casos, acudir a la Corte.", "f": "Apelamos cuando la decisión es desfavorable y acompañamos la ejecución de la pena si la hay."}];
+  var bs=document.querySelectorAll('.rt-nodos button');if(!bs.length)return;
+  var fill=document.getElementById('rt-fill'),num=document.getElementById('rt-num'),tit=document.getElementById('rt-tit'),q=document.getElementById('rt-q'),f=document.getElementById('rt-f');
+  var prev=document.getElementById('rt-prev'),next=document.getElementById('rt-next'),txt=document.querySelector('.rt-txt'),i=0;
+  function ir(n,foco){if(n<0||n>=D.length)return;i=n;
+    bs.forEach(function(b,k){b.setAttribute('aria-selected',k===i?'true':'false');b.tabIndex=k===i?0:-1;b.classList.toggle('hecho',k<i)});
+    fill.style.width=(i/(D.length-1)*100)+'%';
+    num.textContent=(i<9?'0':'')+(i+1);tit.textContent=D[i].t;q.textContent=D[i].q;f.textContent=D[i].f;
+    txt.classList.remove('cambia');void txt.offsetWidth;txt.classList.add('cambia');
+    prev.disabled=i===0;next.disabled=i===D.length-1;
+    if(foco)bs[i].focus();
+    bs[i].scrollIntoView&&window.innerWidth<760&&bs[i].parentNode.parentNode.scrollTo({left:bs[i].parentNode.offsetLeft-18,behavior:'smooth'});}
+  bs.forEach(function(b,k){b.onclick=function(){ir(k)};
+    b.onkeydown=function(e){if(e.key==='ArrowRight'){e.preventDefault();ir(Math.min(i+1,D.length-1),1)}if(e.key==='ArrowLeft'){e.preventDefault();ir(Math.max(i-1,0),1)}}});
+  prev.onclick=function(){ir(i-1)};next.onclick=function(){ir(i+1)};
+  ir(0);
 })();
 
 /* ---- TikTok ---- */
