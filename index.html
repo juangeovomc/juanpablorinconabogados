@@ -8,7 +8,7 @@
 <link rel="apple-touch-icon" href="img/favicon.png">
 <script>document.documentElement.className="js"</script>
 <title>Juan Pablo Rincón Cardona | Abogado penalista en Medellín – Juan Pablo Rincón Abogados</title>
-<meta name="description" content="Firma de abogados en Laureles, Medellín, dirigida por Juan Pablo Rincón Cardona, especialista en derecho procesal penal. Defensa penal, víctimas y extinción de dominio, y abogados para laboral, civil y sucesiones. Citas: 316 146 7923.">
+<meta name="description" content="Firma de abogados en Laureles, Medellín, dirigida por Juan Pablo Rincón Cardona, especialista en derecho procesal penal. Defensa penal, víctimas y extinción de dominio, y abogados para laboral, civil y sucesiones. Atención en español e inglés. Citas: 316 146 7923.">
 <link rel="canonical" href="https://juanpablorinconabogados.com/">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
@@ -35,6 +35,7 @@
     "addressCountry": "CO"
   },
   "areaServed": "Colombia",
+  "knowsLanguage": ["es", "en"],
   "hasMap": "https://maps.app.goo.gl/oepVBKGpDa2KkF6n8",
   "sameAs": ["https://www.instagram.com/juanpablorincon31"],
   "founder": {
@@ -432,8 +433,8 @@ h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05;text-wrap:bal
 @media (max-width:359px){.dock-btn small{display:none}}
 
 /* ---------- Menú en celular ---------- */
-@media (min-width:1240px){.barra nav{display:flex}.barra nav a{white-space:nowrap}}
-@media (max-width:1239px){
+@media (min-width:1320px){.barra nav{display:flex}.barra nav a{white-space:nowrap}}
+@media (max-width:1319px){
   .barra .pag{flex-wrap:wrap;row-gap:6px}
   .barra img{height:52px}
   .barra nav{display:flex;order:3;width:100%;gap:22px;overflow-x:auto;padding:4px 0 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
@@ -443,8 +444,8 @@ h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05;text-wrap:bal
 html{scroll-padding-top:150px}
 .areas [role=tab]{z-index:0}
 @media (min-width:860px){.areas [role=tab][aria-selected=true]::before{width:0}}
-@media (min-width:1240px){.barra nav{gap:22px}.barra nav a{letter-spacing:.13em}}
-@media (min-width:1240px){html{scroll-padding-top:100px}}
+@media (min-width:1320px){.barra nav{gap:22px}.barra nav a{letter-spacing:.12em}}
+@media (min-width:1320px){html{scroll-padding-top:100px}}
 
 /* ---------- Pulido ---------- */
 .btn-urg{background:#0e7a4b;border-color:#0e7a4b;color:#fff}
@@ -481,6 +482,22 @@ footer{padding-bottom:max(44px,env(safe-area-inset-bottom))}
   .pag{max-width:1360px}
   body{font-size:17px}
 }
+
+/* ---------- Cómo llegar ---------- */
+.llegar{gap:12px!important}
+.rutas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.ruta{display:flex;align-items:center;justify-content:center;gap:8px;padding:13px 10px;border:1px solid var(--linea-fuerte);background:var(--fondo-2);color:var(--marfil);text-decoration:none;font:600 11.5px/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;transition:border-color .2s,background .2s,transform .2s;text-align:center}
+.ruta:hover{border-color:var(--plata-clara);background:var(--superficie);transform:translateY(-2px)}
+.ruta.waze svg{color:#33ccff}
+@media (max-width:420px){.rutas{grid-template-columns:minmax(0,1fr)}.ruta{justify-content:flex-start;padding:14px 16px}}
+.inicio .dato a{color:var(--marfil);text-underline-offset:3px}
+
+/* ---------- Internacional ---------- */
+.intl{display:grid;grid-template-columns:minmax(0,1fr);border-top:1px solid var(--linea-fuerte)}
+@media (min-width:860px){.intl{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:56px}}
+.intl li{padding:22px 0;border-bottom:1px solid var(--linea);display:flex;flex-direction:column;gap:6px}
+.intl b{font-family:var(--serif);font-weight:500;font-size:26px;line-height:1.15}
+.intl span{color:var(--texto-2);font-size:15px}
 
 /* ---------- Pie ---------- */
 footer{padding-block:56px 44px}
@@ -530,10 +547,10 @@ footer b{color:var(--marfil);font-weight:500}
   },
   {
    "@type": "Question",
-   "name": "¿Atienden casos fuera de Medellín?",
+   "name": "¿Atienden fuera de Medellín o desde el exterior?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Sí. La oficina está en Laureles, Medellín, y atendemos consultas virtuales y procesos en otras ciudades del país."
+    "text": "Sí. La oficina está en Laureles, Medellín, y atendemos consultas virtuales y procesos en otras ciudades del país. También atendemos en inglés a clientes extranjeros y a colombianos que viven en el exterior."
    }
   },
   {
@@ -555,12 +572,13 @@ footer b{color:var(--marfil);font-weight:500}
     <a href="#inicio" aria-label="Juan Pablo Rincón Abogados, inicio"><img src="img/logo.png" alt="Juan Pablo Rincón Abogados" width="420" height="299" fetchpriority="high"></a>
     <nav aria-label="Secciones">
       <a href="#areas">Áreas</a>
-      <a href="#urgencias">Urgencias penales</a>
+      <a href="#urgencias">Urgencias</a>
       <a href="#extincion">Extinción de dominio</a>
       <a href="#programa">Programa</a>
       <a href="#firma">El director</a>
       <a href="#resenas">Reseñas</a>
       <a href="#preguntas">Preguntas</a>
+      <a href="#english" lang="en">English</a>
     </nav>
     <a class="btn" href="#contacto">Agendar cita</a>
   </div>
@@ -582,7 +600,7 @@ footer b{color:var(--marfil);font-weight:500}
         <div><b>9</b><span>Áreas<br>de práctica</span></div>
         <div><b>5,0</b><span>★★★★★ en Google<br>más de 70 opiniones</span></div>
       </div>
-      <p class="dato">Atención con cita previa. Calle 33A No. 71A – 43, Laureles, Medellín.</p>
+      <p class="dato">Atención con cita previa, en español e inglés. Calle 33A No. 71A – 43, Laureles, Medellín. <a href="#llegar">Cómo llegar</a></p>
     </div>
     <figure class="foto sube r2">
       <div class="img"><img fetchpriority="high" src="img/director.jpg" alt="Juan Pablo Rincón Cardona, director de la firma, sentado en un sillón" width="724" height="1086"></div>
@@ -860,6 +878,23 @@ footer b{color:var(--marfil);font-weight:500}
   </div>
 </section>
 
+<section class="sec-m fade-in" id="english" lang="en">
+  <span class="rot">International clients</span>
+  <div class="cuerpo">
+    <header>
+      <h2>We also <em>speak English.</em></h2>
+      <p class="entrada">Juan Pablo Rincón Abogados advises foreign nationals, Colombians living abroad and international companies with legal matters in Colombia. Meetings in person at our office in Medellín or by video call, in English or Spanish.</p>
+    </header>
+    <ul class="intl">
+      <li><b>Criminal defense</b><span>For foreigners arrested, charged or investigated in Colombia, and for victims of crimes committed here.</span></li>
+      <li><b>Asset forfeiture</b><span>Defense of property in Colombia affected by an extinción de dominio proceeding: seizures, freezes and claims of good-faith owners.</span></li>
+      <li><b>Real estate and inheritance</b><span>Buying, selling or inheriting property in Colombia while living abroad, with title review before you sign or pay.</span></li>
+      <li><b>No need to travel</b><span>With a power of attorney granted abroad, we can act on your behalf before Colombian courts, notaries and authorities.</span></li>
+    </ul>
+    <div><a class="btn" id="wa-en" href="https://wa.me/573161467923?text=Hello.%20I%20would%20like%20to%20schedule%20a%20consultation%20with%20the%20firm." target="_blank" rel="noopener">Write to us on WhatsApp <span class="fl" aria-hidden="true">→</span></a></div>
+  </div>
+</section>
+
 <section class="sec-m fade-in" id="preguntas">
   <span class="rot">Preguntas frecuentes</span>
   <div class="cuerpo">
@@ -871,7 +906,7 @@ footer b{color:var(--marfil);font-weight:500}
       <details class="pregunta"><summary>¿Me pueden quitar un bien si no he cometido ningún delito?</summary><p>Puede ocurrir, porque la extinción de dominio se dirige contra el bien y no contra la persona, y no exige una condena penal. Por eso el propietario o el tercero de buena fe tiene que demostrar dentro del proceso el origen lícito del bien o su buena fe exenta de culpa.</p></details>
       <details class="pregunta"><summary>¿Qué es el control de legalidad en extinción de dominio?</summary><p>Es la petición para que un juez revise si la suspensión del poder dispositivo, el embargo o el secuestro de un bien se decretaron con fundamento suficiente y si son necesarios y proporcionales. Se presenta ante la Fiscalía, que remite la carpeta al juez. Si prospera, las medidas se levantan.</p></details>
       <details class="pregunta"><summary>¿Representan también a las víctimas?</summary><p>Sí. Representamos a víctimas en el proceso penal, incluido el incidente de reparación integral, y acompañamos reclamaciones ante la Unidad para las Víctimas.</p></details>
-      <details class="pregunta"><summary>¿Atienden casos fuera de Medellín?</summary><p>Sí. La oficina está en Laureles, Medellín, y atendemos consultas virtuales y procesos en otras ciudades del país.</p></details>
+      <details class="pregunta"><summary>¿Atienden fuera de Medellín o desde el exterior?</summary><p>Sí. La oficina está en Laureles, Medellín, y atendemos consultas virtuales y procesos en otras ciudades del país. También atendemos en inglés a clientes extranjeros y a colombianos que viven en el exterior.</p></details>
       <details class="pregunta"><summary>¿Cómo se fijan los honorarios?</summary><p>Después de la consulta usted recibe una oferta de servicios por escrito con el alcance del encargo, los honorarios, la forma de pago y el plazo estimado. Nada se firma antes de que usted la conozca.</p></details>
     </div>
   </div>
@@ -902,7 +937,11 @@ footer b{color:var(--marfil);font-weight:500}
         <div><dt class="rot">Citas · Secretaría</dt><dd class="num"><a class="tel" href="tel:+573161467923">316 146 7923</a></dd><small>Por WhatsApp o llamada. Canal de entrada para citas y consultas.</small></div>
         <div><dt class="rot">Urgencias · Celular del director</dt><dd class="num"><a class="tel" href="tel:+573017445460">301 744 5460</a></dd><small>Para capturas, allanamientos y audiencias inminentes.</small></div>
         <div><dt class="rot">Correo</dt><dd style="font-size:clamp(17px,2.2vw,20px)"><a class="tel" href="mailto:juanpablorinconabogado@gmail.com">juanpablorinconabogado@gmail.com</a></dd></div>
-        <div><dt class="rot">Oficina</dt><dd class="txt">Calle 33A No. 71A – 43<br>Laureles, Medellín</dd><small>Atención únicamente con cita previa. <a href="https://maps.app.goo.gl/oepVBKGpDa2KkF6n8" target="_blank" rel="noopener">Abrir en Google Maps</a></small></div>
+        <div><dt class="rot">Oficina</dt><dd class="txt">Calle 33A No. 71A – 43<br>Laureles, Medellín</dd><small>Atención únicamente con cita previa.</small></div>
+        <div class="llegar" id="llegar"><span class="rot">Cómo llegar</span>
+          <div class="rutas"><a class="ruta" href="https://www.google.com/maps/dir/?api=1&amp;destination=Calle+33A+%2371A-43,+Laureles,+Medell%C3%ADn,+Antioquia,+Colombia" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>Google Maps</span></a><a class="ruta waze" href="https://waze.com/ul?q=Calle%2033A%20%2371A-43%2C%20Laureles%2C%20Medell%C3%ADn&amp;navigate=yes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12.1 3C7.3 3 3.6 6.4 3.4 10.9c-.1 1.6-1 2.6-2 3.1 1.2 1.6 3 2.7 4.8 3.2a2.2 2.2 0 0 0 4.3.6h3.2a2.2 2.2 0 0 0 4.3-.3c2.7-1.3 4.6-4 4.6-7C22.6 6.4 17.8 3 12.1 3zM9 10.2a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm6 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm-3 4.5c-1.6 0-2.9-1-3.3-2.3h1.1c.4.8 1.2 1.3 2.2 1.3s1.8-.5 2.2-1.3h1.1c-.4 1.3-1.7 2.3-3.3 2.3z"/></svg><span>Waze</span></a><a class="ruta" href="https://maps.apple.com/?daddr=Calle+33A+%2371A-43,+Medell%C3%ADn,+Colombia" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>Apple Maps</span></a></div>
+          <small>Toque el botón de la aplicación que use y le abre la ruta directo hasta la oficina.</small>
+        </div>
         <div class="mapa"><iframe title="Ubicación de la oficina en Laureles, Medellín" src="https://www.google.com/maps?q=Calle+33A+%2371A-43,+Laureles,+Medell%C3%ADn,+Antioquia&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
       </dl>
     </div>
@@ -916,7 +955,7 @@ footer b{color:var(--marfil);font-weight:500}
   <div class="pag">
     <img src="img/logo.png" alt="Juan Pablo Rincón Abogados" width="420" height="299" loading="lazy">
     <div>
-      <p><b>Juan Pablo Rincón Abogados.</b> Calle 33A No. 71A – 43, Laureles, Medellín, Antioquia. Director: Juan Pablo Rincón Cardona, T.P. 438.368 del C.S. de la J.</p>
+      <p><b>Juan Pablo Rincón Abogados.</b> Calle 33A No. 71A – 43, Laureles, Medellín, Antioquia. Director: Juan Pablo Rincón Cardona.</p>
       <nav class="pie-links" aria-label="Enlaces de la firma"><a href="https://wa.me/573161467923" target="_blank" rel="noopener">WhatsApp de citas</a><a href="https://maps.app.goo.gl/oepVBKGpDa2KkF6n8" target="_blank" rel="noopener">Google Maps</a><a href="https://www.instagram.com/juanpablorincon31" target="_blank" rel="noopener">Instagram</a><a href="mailto:juanpablorinconabogado@gmail.com">Correo</a></nav>
       <p>La información de este sitio es de carácter general y no constituye asesoría jurídica ni crea una relación abogado-cliente. Ningún contenido promete o garantiza un resultado. Los datos personales que usted comparta con la firma se tratan conforme a la Ley 1581 de 2012.</p>
     </div>
