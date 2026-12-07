@@ -406,8 +406,30 @@ h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05;text-wrap:bal
 .mapa iframe{display:block;width:100%;height:260px;border:1px solid var(--linea-fuerte);filter:grayscale(1) invert(.92) contrast(.9)}
 
 /* ---------- WhatsApp flotante ---------- */
-.wa-flot{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));z-index:30;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#25d366;color:#fff;box-shadow:0 10px 30px rgba(0,0,0,.45);transition:transform .25s}
-.wa-flot:hover{transform:scale(1.08)}
+.dock{position:fixed;z-index:40;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+.dock-btn{display:flex;align-items:center;gap:12px;text-decoration:none;border-radius:999px;padding:10px 20px 10px 10px;box-shadow:0 12px 32px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.08) inset;transition:transform .25s,box-shadow .25s,filter .25s}
+.dock-btn:hover{transform:translateY(-3px);filter:brightness(1.06);box-shadow:0 18px 40px rgba(0,0,0,.55)}
+.dock-btn{min-width:214px}
+.dock-btn .ic{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;flex:none;background:rgba(255,255,255,.18)}
+.dock-btn .tx{display:flex;flex-direction:column;line-height:1.15}
+.dock-btn b{font:700 13px/1.15 var(--sans);letter-spacing:.06em;text-transform:uppercase}
+.dock-btn small{font:500 11px/1.3 var(--sans);opacity:.85}
+.dock-btn.agenda{background:#25d366;color:#04261a}
+.dock-btn.agenda .ic{background:rgba(4,38,26,.12)}
+.dock-btn.urg{background:#0e7a4b;color:#fff;position:relative}
+.dock-btn.urg .ic{position:relative}
+.dock-btn.urg .ic::after{content:"";position:absolute;inset:-2px;border-radius:50%;border:2px solid #7dffb5;animation:latido 2s ease-out infinite}
+@keyframes latido{0%{transform:scale(1);opacity:.9}100%{transform:scale(1.7);opacity:0}}
+@media (prefers-reduced-motion:reduce){.dock-btn.urg .ic::after{animation:none;opacity:0}}
+@media (max-width:699px){
+  .dock{left:0;right:0;bottom:0;flex-direction:row;gap:8px;padding:10px max(12px,env(safe-area-inset-right)) max(10px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));background:rgba(10,10,10,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--linea)}
+  .dock-btn{flex:1 1 0;min-width:0!important;justify-content:center;padding:8px 10px;gap:8px;border-radius:14px}
+  .dock-btn .ic{width:32px;height:32px}
+  .dock-btn b{font-size:12px;letter-spacing:.04em}
+  .dock-btn small{font-size:10px}
+  body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+}
+@media (max-width:359px){.dock-btn small{display:none}}
 
 /* ---------- Menú en celular ---------- */
 @media (min-width:1240px){.barra nav{display:flex}.barra nav a{white-space:nowrap}}
@@ -423,6 +445,42 @@ html{scroll-padding-top:150px}
 @media (min-width:860px){.areas [role=tab][aria-selected=true]::before{width:0}}
 @media (min-width:1240px){.barra nav{gap:22px}.barra nav a{letter-spacing:.13em}}
 @media (min-width:1240px){html{scroll-padding-top:100px}}
+
+/* ---------- Pulido ---------- */
+.btn-urg{background:#0e7a4b;border-color:#0e7a4b;color:#fff}
+.btn-urg:hover{background:#0b6640;border-color:#0b6640;color:#fff}
+.oficina a.tel{color:inherit;text-decoration:none;border-bottom:1px solid var(--linea-fuerte);transition:border-color .2s}
+.oficina a.tel:hover{border-color:var(--plata-clara)}
+.nota-g{align-self:flex-start;display:inline-flex;flex-wrap:wrap;align-items:center;gap:10px 12px;padding:12px 18px;border:1px solid var(--linea-fuerte);background:var(--fondo-2);text-decoration:none;color:var(--texto-2);font-size:13px;transition:border-color .2s}
+.nota-g:hover{border-color:var(--plata-clara)}
+.nota-g .g{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:#fff;color:#4285f4;font:700 15px/1 Arial,sans-serif}
+.nota-g b{font-family:var(--serif);font-weight:500;font-size:26px;line-height:1;color:var(--marfil)}
+.nota-g .es{color:#fbbc04;letter-spacing:2px}
+.cifras span{white-space:nowrap}
+.pie-links{display:flex;flex-wrap:wrap;gap:10px 24px;margin:18px 0 22px}
+.pie-links a{font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;color:var(--texto-2)}
+.pie-links a:hover{color:var(--marfil)}
+footer{padding-bottom:max(44px,env(safe-area-inset-bottom))}
+@media (max-width:599px){
+  .btn{letter-spacing:.12em;padding:16px 20px;justify-content:space-between}
+  .inicio .acc .btn,.cuerpo > div > .btn{width:100%}
+  .cifras{gap:18px 32px}
+  .cifras b{font-size:42px}
+  .barra .btn{padding:11px 14px;font-size:10.5px;letter-spacing:.12em}
+  .foto::before{inset:8px -8px -8px 8px}
+  .oficina dd{font-size:22px}
+  footer img{height:84px}
+}
+@media (max-width:379px){
+  .inicio h1{font-size:40px}
+  .cuerpo h2{font-size:31px}
+  .rot{letter-spacing:.18em}
+  .barra img{height:44px}
+}
+@media (min-width:1600px){
+  .pag{max-width:1360px}
+  body{font-size:17px}
+}
 
 /* ---------- Pie ---------- */
 footer{padding-block:56px 44px}
@@ -522,6 +580,7 @@ footer b{color:var(--marfil);font-weight:500}
       <div class="cifras num">
         <div><b>+100</b><span>Clientes<br>representados</span></div>
         <div><b>9</b><span>Áreas<br>de práctica</span></div>
+        <div><b>5,0</b><span>★★★★★ en Google<br>más de 70 opiniones</span></div>
       </div>
       <p class="dato">Atención con cita previa. Calle 33A No. 71A – 43, Laureles, Medellín.</p>
     </div>
@@ -611,7 +670,7 @@ footer b{color:var(--marfil);font-weight:500}
         </ol>
       </div>
     </div>
-    <div><a class="btn" id="wa-urg" href="https://wa.me/573161467923" target="_blank" rel="noopener">Hay una captura: escribir ahora <span class="fl" aria-hidden="true">→</span></a></div>
+    <div><a class="btn btn-urg" id="wa-urg" href="https://wa.me/573017445460" target="_blank" rel="noopener">Hay una captura: escribir ahora <span class="fl" aria-hidden="true">→</span></a></div>
   </div>
 </section>
 
@@ -745,7 +804,8 @@ footer b{color:var(--marfil);font-weight:500}
   <div class="cuerpo">
     <header>
       <h2>La confianza se construye <em>con resultados.</em></h2>
-      <p class="entrada">Calificación de 5,0 con más de 70 opiniones en Google. Estas son algunas de ellas, tal como las escribieron nuestros clientes.</p>
+      <p class="entrada">Estas son algunas de las opiniones que nuestros clientes han dejado en Google, tal como las escribieron.</p>
+      <a class="nota-g" href="https://maps.app.goo.gl/oepVBKGpDa2KkF6n8" target="_blank" rel="noopener"><span class="g">G</span><b>5,0</b><span class="es">★★★★★</span><span>Más de 70 opiniones en Google</span></a>
     </header>
     <div class="resenas">
       <article class="resena fade-in" style="animation-delay: 0.1s">
@@ -839,9 +899,9 @@ footer b{color:var(--marfil);font-weight:500}
         </div>
       </form>
       <dl class="oficina">
-        <div><dt class="rot">Secretaría · WhatsApp</dt><dd class="num">316 146 7923</dd><small>Canal de entrada para citas y consultas.</small></div>
-        <div><dt class="rot">Celular del director</dt><dd class="num">301 744 5460</dd></div>
-        <div><dt class="rot">Correo</dt><dd style="font-size:20px">juanpablorinconabogado@gmail.com</dd></div>
+        <div><dt class="rot">Citas · Secretaría</dt><dd class="num"><a class="tel" href="tel:+573161467923">316 146 7923</a></dd><small>Por WhatsApp o llamada. Canal de entrada para citas y consultas.</small></div>
+        <div><dt class="rot">Urgencias · Celular del director</dt><dd class="num"><a class="tel" href="tel:+573017445460">301 744 5460</a></dd><small>Para capturas, allanamientos y audiencias inminentes.</small></div>
+        <div><dt class="rot">Correo</dt><dd style="font-size:clamp(17px,2.2vw,20px)"><a class="tel" href="mailto:juanpablorinconabogado@gmail.com">juanpablorinconabogado@gmail.com</a></dd></div>
         <div><dt class="rot">Oficina</dt><dd class="txt">Calle 33A No. 71A – 43<br>Laureles, Medellín</dd><small>Atención únicamente con cita previa. <a href="https://maps.app.goo.gl/oepVBKGpDa2KkF6n8" target="_blank" rel="noopener">Abrir en Google Maps</a></small></div>
         <div class="mapa"><iframe title="Ubicación de la oficina en Laureles, Medellín" src="https://www.google.com/maps?q=Calle+33A+%2371A-43,+Laureles,+Medell%C3%ADn,+Antioquia&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
       </dl>
@@ -856,13 +916,21 @@ footer b{color:var(--marfil);font-weight:500}
   <div class="pag">
     <img src="img/logo.png" alt="Juan Pablo Rincón Abogados" width="420" height="299" loading="lazy">
     <div>
-      <p><b>Juan Pablo Rincón Abogados.</b> Calle 33A No. 71A – 43, Laureles, Medellín, Antioquia.</p>
+      <p><b>Juan Pablo Rincón Abogados.</b> Calle 33A No. 71A – 43, Laureles, Medellín, Antioquia. Director: Juan Pablo Rincón Cardona, T.P. 438.368 del C.S. de la J.</p>
+      <nav class="pie-links" aria-label="Enlaces de la firma"><a href="https://wa.me/573161467923" target="_blank" rel="noopener">WhatsApp de citas</a><a href="https://maps.app.goo.gl/oepVBKGpDa2KkF6n8" target="_blank" rel="noopener">Google Maps</a><a href="https://www.instagram.com/juanpablorincon31" target="_blank" rel="noopener">Instagram</a><a href="mailto:juanpablorinconabogado@gmail.com">Correo</a></nav>
       <p>La información de este sitio es de carácter general y no constituye asesoría jurídica ni crea una relación abogado-cliente. Ningún contenido promete o garantiza un resultado. Los datos personales que usted comparta con la firma se tratan conforme a la Ley 1581 de 2012.</p>
     </div>
   </div>
 </footer>
 
-<a class="wa-flot" id="wa-flot" href="https://wa.me/573161467923" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp a la secretaría"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.3.6 4.5 1.8 6.4L3 29l7-1.8c1.8 1 3.9 1.5 6 1.5 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.6C5.3 10 10.1 5.3 16 5.3S26.7 10 26.7 15.8 21.9 26.4 16 26.4zm5.9-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
+<div class="dock" role="group" aria-label="Contacto rápido por WhatsApp">
+  <a class="dock-btn urg" id="dock-urg" href="https://wa.me/573017445460" target="_blank" rel="noopener">
+    <span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3 2 20h20L12 3zm0 6v5m0 3v.5"/></svg></span><span class="tx"><b>Urgencias</b><small>Celular del director</small></span>
+  </a>
+  <a class="dock-btn agenda" id="dock-cita" href="https://wa.me/573161467923" target="_blank" rel="noopener">
+    <span class="ic"><svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.3.6 4.5 1.8 6.4L3 29l7-1.8c1.8 1 3.9 1.5 6 1.5 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.6C5.3 10 10.1 5.3 16 5.3S26.7 10 26.7 15.8 21.9 26.4 16 26.4zm5.9-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></span><span class="tx"><b>Agendar cita</b><small>Secretaría</small></span>
+  </a>
+</div>
 
 <script>
 (function(){
@@ -1005,8 +1073,10 @@ footer b{color:var(--marfil);font-weight:500}
   }
   inC.addEventListener("input",function(){tocado=true;pintar()});
   pintar();setInterval(pintar,60000);
-  $("wa-urg").href=WA+"?text="+encodeURIComponent("URGENTE. Hay una persona capturada y necesito hablar con un abogado de la firma.");
-  $("wa-flot").href=WA+"?text="+encodeURIComponent("Buen día. Quisiera agendar una cita con la firma.");
+  $("wa-urg").href="https://wa.me/573017445460?text="+encodeURIComponent("URGENTE. Hay una persona capturada y necesito hablar con el doctor Juan Pablo Rincón.");
+  var WA_DIR = "https://wa.me/573017445460";
+  $("dock-cita").href=WA+"?text="+encodeURIComponent("Buen día. Quisiera agendar una cita con la firma.");
+  $("dock-urg").href=WA_DIR+"?text="+encodeURIComponent("URGENTE. Necesito hablar con el doctor Juan Pablo Rincón.");
   $("wa-ed").href=WA+"?text="+encodeURIComponent("Buen día. Quisiera consultar un caso de extinción de dominio.");
   $("wa-prog").href=WA+"?text="+encodeURIComponent("Buen día. Quisiera recibir el portafolio del Programa de Protección Jurídica Integral.");
 
