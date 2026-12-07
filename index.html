@@ -4,10 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0a0a0a">
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png">
-<link rel="icon" type="image/png" sizes="512x512" href="/img/icon-512.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/favicon.png">
 <script>document.documentElement.className="js"</script>
 <title>Juan Pablo Rincón Cardona | Abogado penalista en Medellín – Juan Pablo Rincón Abogados</title>
 <meta name="description" content="Firma de abogados en Laureles, Medellín, dirigida por Juan Pablo Rincón Cardona, especialista en derecho procesal penal. Defensa penal, víctimas y extinción de dominio, y abogados para laboral, civil y sucesiones. Atención en español e inglés. Citas: 316 146 7923.">
@@ -27,7 +25,7 @@
   "name": "Juan Pablo Rincón Abogados",
   "url": "https://juanpablorinconabogados.com/",
   "image": "https://juanpablorinconabogados.com/img/director.jpg",
-  "logo": "https://juanpablorinconabogados.com/img/icon-512.png",
+  "logo": "https://juanpablorinconabogados.com/img/favicon.png",
   "telephone": "+57 316 146 7923",
   "address": {
     "@type": "PostalAddress",
@@ -39,7 +37,7 @@
   "areaServed": "Colombia",
   "knowsLanguage": ["es", "en"],
   "hasMap": "https://maps.app.goo.gl/oepVBKGpDa2KkF6n8",
-  "sameAs": ["https://www.instagram.com/juanpablorincon31"],
+  "sameAs": ["https://www.instagram.com/juanpablorincon31", "https://www.tiktok.com/@juanpablorinconabogados"],
   "founder": {
     "@type": "Person",
     "name": "Juan Pablo Rincón Cardona",
@@ -588,6 +586,81 @@ footer img{height:104px;width:auto}
 footer p{font-size:12.5px;color:var(--texto-2);max-width:86ch}
 footer p + p{margin-top:12px}
 footer b{color:var(--marfil);font-weight:500}
+
+/* ---------- En terreno (historias) ---------- */
+.st-wrap{display:grid;gap:28px;align-items:start}
+@media (min-width:900px){.st-wrap{grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:48px}}
+.st{position:relative;aspect-ratio:9/16;max-width:380px;width:100%;border-radius:22px;overflow:hidden;background:#000;border:1px solid var(--linea-fuerte);box-shadow:0 30px 80px rgba(0,0,0,.6);outline:none;margin-inline:auto}
+.st:focus-visible{box-shadow:0 0 0 2px var(--plata-clara)}
+.st-f{position:absolute;inset:0;margin:0;opacity:0;transition:opacity .5s ease;display:flex;align-items:center;justify-content:center}
+.st-f.on{opacity:1;z-index:1}
+.st-f img{width:100%;height:100%;object-fit:cover}
+.st-f img.tv{height:auto;object-fit:contain}
+.st-f.on img{animation:stzoom 6s ease-out both}
+@keyframes stzoom{from{transform:scale(1.06)}to{transform:scale(1)}}
+.st-f figcaption{position:absolute;left:0;right:0;bottom:0;padding:70px 20px 22px;background:linear-gradient(transparent,rgba(0,0,0,.88));font-size:14.5px;line-height:1.5;color:var(--marfil)}
+.st-f figcaption b{display:block;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--plata);margin-bottom:4px;font-weight:600}
+.st-bars{position:absolute;top:12px;left:12px;right:12px;display:flex;gap:5px;z-index:3}
+.st-bars i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.28);overflow:hidden;position:relative}
+.st-bars i::after{content:"";position:absolute;inset:0;background:#fff;transform:scaleX(var(--p,0));transform-origin:left}
+.st-nav{position:absolute;top:0;bottom:90px;width:42%;z-index:2;background:none;border:0;cursor:pointer;padding:0}
+.st-nav.prev{left:0}.st-nav.next{right:0}
+.st-pausa{position:absolute;top:26px;right:14px;z-index:3;background:rgba(0,0,0,.45);color:#fff;border:0;border-radius:50%;width:34px;height:34px;font-size:11px;cursor:pointer;letter-spacing:-2px}
+.st-lista{list-style:none;margin:0;padding:0;display:grid;gap:2px;border-top:1px solid var(--linea)}
+.st-lista button{width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--linea);color:var(--texto-2);font:inherit;font-size:clamp(18px,2.2vw,26px);font-family:var(--serif);padding:16px 4px;cursor:pointer;display:flex;gap:18px;align-items:baseline;transition:color .25s,padding .25s}
+.st-lista button span{font-family:var(--sans);font-size:11px;letter-spacing:.2em;color:var(--plata)}
+.st-lista button:hover,.st-lista button[aria-current="true"]{color:var(--marfil);padding-left:12px}
+@media (max-width:899px){.st-lista{display:none}}
+
+.logros{list-style:none;margin:0 0 34px;padding:0;display:grid;gap:1px;background:var(--linea);border:1px solid var(--linea);border-radius:14px;overflow:hidden}
+@media (min-width:760px){.logros{grid-template-columns:repeat(3,1fr)}}
+.logros li{background:var(--fondo);padding:20px 22px;display:flex;flex-direction:column;gap:6px;transition:background .3s}
+.logros li:hover{background:#121212}
+.lg-k{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--plata)}
+.lg-v{font-family:var(--serif);font-size:21px;line-height:1.3;color:var(--marfil)}
+.lg-v b{font-weight:600}
+/* ---------- TikTok ---------- */
+.tk-top{display:flex;flex-wrap:wrap;gap:20px 28px;align-items:center;justify-content:space-between;margin-bottom:26px}
+.tk-perfil{display:flex;gap:14px;align-items:center;text-decoration:none;color:var(--marfil);border:1px solid var(--linea-fuerte);border-radius:999px;padding:10px 22px 10px 10px;transition:border-color .25s,transform .25s}
+.tk-perfil:hover{border-color:var(--plata-clara);transform:translateY(-2px)}
+.tk-logo{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#000;color:#fff;box-shadow:-2px -2px 0 #25f4ee inset,2px 2px 0 #fe2c55 inset}
+.tk-perfil b{display:block;font-size:14px;font-weight:600;overflow-wrap:anywhere}
+.tk-perfil small{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--texto-2)}
+.tk-filtros{display:flex;flex-wrap:wrap;gap:8px}
+.tk-filtros button{background:none;border:1px solid var(--linea-fuerte);color:var(--texto-2);border-radius:999px;padding:8px 15px;font:inherit;font-size:12px;letter-spacing:.06em;cursor:pointer;transition:all .2s}
+.tk-filtros button:hover{color:var(--marfil)}
+.tk-filtros button[aria-pressed="true"]{background:var(--marfil);color:#0a0a0a;border-color:var(--marfil)}
+.tk-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:14px}
+.tk-grid li[hidden]{display:none}
+.tk-grid li.entra{animation:tkin .45s ease both}
+@keyframes tkin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.tk-card{position:relative;width:100%;height:100%;min-height:190px;text-align:left;font:inherit;color:var(--marfil);background:linear-gradient(160deg,#1c1c1c,#0f0f0f);border:1px solid var(--linea);border-radius:16px;padding:20px 20px 56px;cursor:pointer;display:flex;flex-direction:column;gap:10px;overflow:hidden;transition:transform .3s,border-color .3s}
+.tk-card::before{content:"";position:absolute;inset:0;background:radial-gradient(400px circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,.09),transparent 45%);opacity:0;transition:opacity .3s;pointer-events:none}
+.tk-card:hover,.tk-card:focus-visible{transform:translateY(-4px);border-color:var(--linea-fuerte)}
+.tk-card:hover::before{opacity:1}
+.tk-tag{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--plata)}
+.tk-q{font-family:var(--serif);font-size:25px;line-height:1.15}
+.tk-d{font-size:13.5px;line-height:1.55;color:var(--texto-2)}
+.tk-play{position:absolute;left:20px;bottom:16px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:11px;background:var(--marfil);color:#0a0a0a;transition:transform .3s}
+.tk-card:hover .tk-play{transform:scale(1.15)}
+.tk-modal{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100%;height:100%;margin:0;inset:0}
+.tk-modal::backdrop{background:rgba(0,0,0,.82);backdrop-filter:blur(6px)}
+.tk-mbox{position:relative;width:min(92vw,340px);margin:4vh auto 0;display:flex;flex-direction:column;gap:12px;align-items:center}
+.tk-frame{width:100%;aspect-ratio:9/16;max-height:80vh;border-radius:18px;overflow:hidden;background:#000}
+.tk-frame iframe{width:100%;height:100%;border:0}
+.tk-cerrar{position:absolute;top:-6px;right:-6px;transform:translate(40%,-40%);z-index:2;width:40px;height:40px;border-radius:50%;border:0;background:var(--marfil);color:#0a0a0a;font-size:16px;cursor:pointer}
+.tk-ext{color:var(--plata-clara);font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.st-f.tvf::before{content:"";position:absolute;inset:-40px;background:url(img/terreno-telemedellin.jpg) center/cover;filter:blur(28px) brightness(.45)}
+.st-f.tvf img{position:relative}
+@media (max-width:699px){
+  .tk-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:-18px;padding:4px 18px 14px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .tk-grid::-webkit-scrollbar{display:none}
+  .tk-grid li{flex:0 0 76%;scroll-snap-align:start}
+  .tk-filtros{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-18px;padding-inline:18px}
+  .tk-filtros::-webkit-scrollbar{display:none}
+  .tk-filtros button{white-space:nowrap}
+}
+@media (prefers-reduced-motion:reduce){.st-f.on img,.tk-grid li.entra{animation:none}}
 </style>
 <script type="application/ld+json">
 {
@@ -657,6 +730,7 @@ footer b{color:var(--marfil);font-weight:500}
       <a href="#extincion">Extinción de dominio</a>
       <a href="#programa">Programa</a>
       <a href="#firma">El director</a>
+      <a href="#tiktok">TikTok</a>
       <a href="#resenas">Reseñas</a>
       <a href="#preguntas">Preguntas</a>
       <a href="#english" lang="en">English</a>
@@ -898,6 +972,89 @@ footer b{color:var(--marfil);font-weight:500}
   </div>
 </section>
 
+<section class="sec-m fade-in" id="terreno">
+  <span class="rot">En terreno</span>
+  <div class="cuerpo">
+    <header>
+      <h2>Donde está el caso, <em>allí está la firma.</em></h2>
+      <p class="entrada">Audiencias, cárceles, fiscalías y medios. Toque la historia para avanzar o deje que corra sola.</p>
+    </header>
+    <ul class="logros" aria-label="Prensa y logros de la firma">
+      <li><span class="lg-k">Prensa nacional</span><span class="lg-v">Hemos salido en <b>Noticias Telemedellín</b> y en <b>El Colombiano</b>.</span></li>
+      <li><span class="lg-k">Estados Unidos</span><span class="lg-v">Hemos recuperado dinero de clientes en reclamaciones ante <b>The Financial Commission</b>.</span></li>
+      <li><span class="lg-k">En todo el país</span><span class="lg-v">Audiencias en Medellín, Bogotá, Cali, la Costa y el sur del país.</span></li>
+    </ul>
+    <div class="st-wrap">
+      <div class="st" id="st" tabindex="0" aria-roledescription="carrusel" aria-label="Historias de la firma en terreno">
+        <div class="st-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <figure class="st-f on tvf" data-t="Noticias Telemedellín"><img src="img/terreno-telemedellin.jpg" alt="Juan Pablo Rincón como abogado penalista invitado en Noticias Telemedellín" width="720" height="589" loading="lazy" decoding="async" class="tv"><figcaption><b>En medios</b>Invitado como abogado penalista en Noticias Telemedellín.</figcaption></figure>
+        <figure class="st-f" data-t="Bogotá"><img src="img/terreno-bogota.jpg" alt="Juan Pablo Rincón en el Aeropuerto Internacional El Dorado, Bogotá" width="600" height="1067" loading="lazy" decoding="async"><figcaption><b>Bogotá</b>Jornada jurídica: audiencias en Paloquemao y diligencias de extinción de dominio.</figcaption></figure>
+        <figure class="st-f" data-t="Itagüí"><img src="img/terreno-itagui.jpg" alt="Juan Pablo Rincón frente a la Cárcel de máxima seguridad de Itagüí" width="600" height="1067" loading="lazy" decoding="async"><figcaption><b>Itagüí</b>Visita a clientes en la Cárcel de máxima seguridad.</figcaption></figure>
+        <figure class="st-f" data-t="Despacho"><img src="img/terreno-despacho.jpg" alt="Juan Pablo Rincón en el despacho" width="576" height="1024" loading="lazy" decoding="async"><figcaption><b>Medellín</b>En el despacho.</figcaption></figure>
+        <button type="button" class="st-nav prev" aria-label="Historia anterior"></button>
+        <button type="button" class="st-nav next" aria-label="Historia siguiente"></button>
+        <button type="button" class="st-pausa" aria-label="Pausar">&#10074;&#10074;</button>
+      </div>
+      <ul class="st-lista" aria-label="Ir a una historia">
+        <li><button type="button" data-i="0" aria-current="true"><span>01</span>Noticias Telemedellín</button></li>
+        <li><button type="button" data-i="1"><span>02</span>Jornada en Bogotá</button></li>
+        <li><button type="button" data-i="2"><span>03</span>Cárcel de Itagüí</button></li>
+        <li><button type="button" data-i="3"><span>04</span>El despacho</button></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec-m fade-in" id="tiktok">
+  <span class="rot">TikTok</span>
+  <div class="cuerpo">
+    <header>
+      <h2>Derecho penal <em>en un minuto.</em></h2>
+      <p class="entrada">Casos cotidianos explicados sin rodeos en nuestra página de TikTok. Escoja una pregunta y véala aquí mismo.</p>
+    </header>
+    <div class="tk-top">
+      <a class="tk-perfil" href="https://www.tiktok.com/@juanpablorinconabogados" target="_blank" rel="noopener"><span class="tk-logo" aria-hidden="true"><svg viewBox="0 0 48 48" width="26" height="26"><path fill="currentColor" d="M33.5 6c.7 4.6 3.4 7.6 8 8v5.2c-3 .2-5.6-.8-8-2.4v11.5C33.5 36.8 27.6 42 21 42 13.9 42 9 36.4 9 30c0-7.6 6.8-13 14.5-11.6v5.6c-3.6-1.1-8.3.8-8.3 5.8 0 3.3 2.6 5.8 5.8 5.8 3.6 0 6-2.4 6-6.4V6z"/></svg></span><span><b>@juanpablorinconabogados</b><small>Seguir en TikTok</small></span></a>
+      <div class="tk-filtros" role="group" aria-label="Filtrar videos">
+        <button type="button" data-f="todos" aria-pressed="true">Todos</button>
+        <button type="button" data-f="captura" aria-pressed="false">Capturas y cárcel</button>
+        <button type="button" data-f="extincion" aria-pressed="false">Extinción de dominio</button>
+        <button type="button" data-f="delitos" aria-pressed="false">Delitos</button>
+        <button type="button" data-f="patrimonio" aria-pressed="false">Patrimonio y empresa</button>
+      </div>
+    </div>
+    <ul class="tk-grid" id="tk-grid">
+        <li data-cat="captura"><button type="button" class="tk-card" data-id="7714507818749005063"><span class="tk-tag">Capturas y cárcel</span><span class="tk-q">¿Te capturaron?</span><span class="tk-d">En menos de 36 horas te tienen que llevar ante un juez. Lo que pasa ese día.</span><span class="tk-play" aria-hidden="true">&#9654;</span></button></li>
+        <li data-cat="extincion"><button type="button" class="tk-card" data-id="7714508883129011464"><span class="tk-tag">Extinción de dominio</span><span class="tk-q">¿Te quitan la casa sin condena?</span><span class="tk-d">Qué es la extinción de dominio y por qué no necesita una condena penal.</span><span class="tk-play" aria-hidden="true">&#9654;</span></button></li>
+        <li data-cat="extincion"><button type="button" class="tk-card" data-id="7714509035596303634"><span class="tk-tag">Extinción de dominio</span><span class="tk-q">¿A quién le arriendas?</span><span class="tk-d">Cuando el inquilino usa tu inmueble para un delito, el bien queda en riesgo.</span><span class="tk-play" aria-hidden="true">&#9654;</span></button></li>
+        <li data-cat="extincion"><button type="button" class="tk-card" data-id="7714519230955261202"><span class="tk-tag">Extinción de dominio</span><span class="tk-q">¿De dónde salió esa plata?</span><span class="tk-d">Enriquecimiento sin justificar y cómo se defiende el origen del patrimonio.</span><span class="tk-play" aria-hidden="true">&#9654;</span></button></li>
+        <li data-cat="captura"><button type="button" class="tk-card" data-id="7714508594124967186"><span class="tk-tag">Capturas y cárcel</span><span class="tk-q">¿Te allanaron la casa?</span><span class="tk-d">El allanamiento necesita orden escrita del fiscal. Qué revisar.</span><span class="tk-play" aria-hidden="true">&#9654;</span></button></li>
+        <li data-cat="captura"><button type="button" class="tk-card" data-id="7714508290981383430"><span class="tk-tag">Capturas y cárcel</span><span class="tk-q">¿Te mandaron a la cárcel?</span><span class="tk-d">La detención preventiva no es una condena. Opciones de la defensa.</span><span class="tk-play" aria-hidden="true">&#9654;</span></button></li>
+        <li data-cat="captura"><button type="button" class="tk-card" data-id="7714519668056231186"><span class="tk-tag">Capturas y cárcel</span><span class="tk-q">¿Capturaron a tu hijo?</span><span class="tk-d">Los adolescentes de 14 a 18 años responden penalmente, en un sistema especial.</span><span class="tk-play" aria-hidden="true">&#9654;</span></button></li>
+        <li data-cat="captura"><button type="button" class="tk-card" data-id="7714518784068914484"><span class="tk-tag">Capturas y cárcel</span><span class="tk-q">¿Te saliste de la casa?</span><span class="tk-d">Detención domiciliaria y el riesgo de una acusación por fuga.</span><span class="tk-play" aria-hidden="true">&#9654;</span></button></li>
+        <li data-cat="delitos"><button type="button" class="tk-card" data-id="7707421005907578132"><span class="tk-tag">Delitos</span><span class="tk-q">¿Un altercado con un policía?</span><span class="tk-d">Cuándo una discusión termina en violencia contra servidor público.</span><span class="tk-play" aria-hidden="true">&#9654;</span></button></li>
+        <li data-cat="delitos"><button type="button" class="tk-card" data-id="7706870818722106645"><span class="tk-tag">Delitos</span><span class="tk-q">Legítima defensa</span><span class="tk-d">Conocer tus derechos puede cambiarlo todo.</span><span class="tk-play" aria-hidden="true">&#9654;</span></button></li>
+        <li data-cat="delitos"><button type="button" class="tk-card" data-id="7706926011421691157"><span class="tk-tag">Delitos</span><span class="tk-q">¿Portar un arma es delito?</span><span class="tk-d">Porte legal, armas de uso privativo y consecuencias penales.</span><span class="tk-play" aria-hidden="true">&#9654;</span></button></li>
+        <li data-cat="delitos"><button type="button" class="tk-card" data-id="7714508734482926866"><span class="tk-tag">Delitos</span><span class="tk-q">¿Te acusan de violación?</span><span class="tk-d">Cuando es tu palabra contra la de otra persona.</span><span class="tk-play" aria-hidden="true">&#9654;</span></button></li>
+        <li data-cat="delitos"><button type="button" class="tk-card" data-id="7714507951549041928"><span class="tk-tag">Delitos</span><span class="tk-q">¿Celular barato?</span><span class="tk-d">Comprar cosas robadas es receptación, aunque no lo supieras de entrada.</span><span class="tk-play" aria-hidden="true">&#9654;</span></button></li>
+        <li data-cat="delitos"><button type="button" class="tk-card" data-id="7714508109980486919"><span class="tk-tag">Delitos</span><span class="tk-q">¿Le revisaste el Face?</span><span class="tk-d">Entrar sin permiso a la cuenta de otro es acceso abusivo.</span><span class="tk-play" aria-hidden="true">&#9654;</span></button></li>
+        <li data-cat="delitos"><button type="button" class="tk-card" data-id="7714519463004998920"><span class="tk-tag">Delitos</span><span class="tk-q">¿Ayudaste a cruzar gente?</span><span class="tk-d">Llevar extranjeros por la frontera puede ser tráfico de migrantes.</span><span class="tk-play" aria-hidden="true">&#9654;</span></button></li>
+        <li data-cat="patrimonio"><button type="button" class="tk-card" data-id="7714507676507589895"><span class="tk-tag">Patrimonio y empresa</span><span class="tk-q">¿Te denunciaron por estafa?</span><span class="tk-d">Un negocio que sale mal no siempre es una estafa.</span><span class="tk-play" aria-hidden="true">&#9654;</span></button></li>
+        <li data-cat="patrimonio"><button type="button" class="tk-card" data-id="7714519027732811015"><span class="tk-tag">Patrimonio y empresa</span><span class="tk-q">¿No pagaste el IVA?</span><span class="tk-d">Omisión del agente retenedor: qué es y cómo se maneja.</span><span class="tk-play" aria-hidden="true">&#9654;</span></button></li>
+        <li data-cat="patrimonio"><button type="button" class="tk-card" data-id="7714518573372198152"><span class="tk-tag">Patrimonio y empresa</span><span class="tk-q">¿Engañaste al juez?</span><span class="tk-d">Fraude procesal: presentar pruebas o documentos falsos en un proceso.</span><span class="tk-play" aria-hidden="true">&#9654;</span></button></li>
+        <li data-cat="patrimonio"><button type="button" class="tk-card" data-id="7714518327426665746"><span class="tk-tag">Patrimonio y empresa</span><span class="tk-q">¿Mentiste en una declaración?</span><span class="tk-d">Faltar a la verdad bajo juramento es falso testimonio.</span><span class="tk-play" aria-hidden="true">&#9654;</span></button></li>
+    </ul>
+    <p class="nota-g">Contenido informativo general. Cada caso es distinto: para el suyo, agende una cita.</p>
+  </div>
+</section>
+
+<dialog class="tk-modal" id="tk-modal" aria-label="Video de TikTok">
+  <div class="tk-mbox">
+    <button type="button" class="tk-cerrar" aria-label="Cerrar video">&#10005;</button>
+    <div class="tk-frame" id="tk-frame"></div>
+    <a class="tk-ext" id="tk-ext" href="https://www.tiktok.com/@juanpablorinconabogados" target="_blank" rel="noopener">Ver en TikTok</a>
+  </div>
+</dialog>
+
 <section class="sec-m fade-in" id="presencia">
   <span class="rot">Presencia</span>
   <div class="cuerpo">
@@ -1098,7 +1255,7 @@ footer b{color:var(--marfil);font-weight:500}
     <img src="img/logo.png" alt="Juan Pablo Rincón Abogados" width="420" height="299" loading="lazy">
     <div>
       <p><b>Juan Pablo Rincón Abogados.</b> Calle 33A No. 71A – 43, Laureles, Medellín, Antioquia. Director: Juan Pablo Rincón Cardona.</p>
-      <nav class="pie-links" aria-label="Enlaces de la firma"><a href="https://wa.me/573161467923" target="_blank" rel="noopener">WhatsApp de citas</a><a href="https://maps.app.goo.gl/oepVBKGpDa2KkF6n8" target="_blank" rel="noopener">Google Maps</a><a href="https://www.instagram.com/juanpablorincon31" target="_blank" rel="noopener">Instagram</a><a href="mailto:juanpablorinconabogado@gmail.com">Correo</a></nav>
+      <nav class="pie-links" aria-label="Enlaces de la firma"><a href="https://wa.me/573161467923" target="_blank" rel="noopener">WhatsApp de citas</a><a href="https://maps.app.goo.gl/oepVBKGpDa2KkF6n8" target="_blank" rel="noopener">Google Maps</a><a href="https://www.instagram.com/juanpablorincon31" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@juanpablorinconabogados" target="_blank" rel="noopener">TikTok</a><a href="mailto:juanpablorinconabogado@gmail.com">Correo</a></nav>
       <p>La información de este sitio es de carácter general y no constituye asesoría jurídica ni crea una relación abogado-cliente. Ningún contenido promete o garantiza un resultado. Los datos personales que usted comparta con la firma se tratan conforme a la Ley 1581 de 2012.</p>
     </div>
   </div>
@@ -1321,6 +1478,58 @@ footer b{color:var(--marfil);font-weight:500}
     try{navigator.clipboard.writeText(texto).then(ok,alt)}catch(e){alt()}
   });
   armar();
+})();
+
+/* ---- Historias en terreno ---- */
+(function(){
+  var st=document.getElementById('st');if(!st)return;
+  var fs=st.querySelectorAll('.st-f'),bars=st.querySelectorAll('.st-bars i'),lis=document.querySelectorAll('.st-lista button');
+  var i=0,t0=0,acum=0,D=6000,pausa=false,visible=false,raf;
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function ir(n){i=(n+fs.length)%fs.length;acum=0;t0=performance.now();
+    fs.forEach(function(f,k){f.classList.toggle('on',k===i)});
+    bars.forEach(function(b,k){b.style.setProperty('--p',k<i?1:0)});
+    lis.forEach(function(b,k){b.setAttribute('aria-current',k===i?'true':'false')});}
+  function tick(now){
+    if(!pausa&&visible&&!reduce){var p=(acum+now-t0)/D;bars[i].style.setProperty('--p',Math.min(p,1));if(p>=1)ir(i+1);}
+    else{t0=now;}
+    raf=requestAnimationFrame(tick);}
+  function setP(v){if(v&&!pausa){acum+=performance.now()-t0;}else if(!v&&pausa){t0=performance.now();}pausa=v;
+    var b=st.querySelector('.st-pausa');b.innerHTML=v?'&#9654;':'&#10074;&#10074;';b.setAttribute('aria-label',v?'Reanudar':'Pausar');}
+  st.querySelector('.prev').onclick=function(){ir(i-1)};
+  st.querySelector('.next').onclick=function(){ir(i+1)};
+  st.querySelector('.st-pausa').onclick=function(){setP(!pausa)};
+  lis.forEach(function(b){b.onclick=function(){ir(+b.dataset.i)}});
+  st.addEventListener('keydown',function(e){if(e.key==='ArrowRight')ir(i+1);if(e.key==='ArrowLeft')ir(i-1);if(e.key===' '){e.preventDefault();setP(!pausa)}});
+  var x0=null;st.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+  st.addEventListener('touchend',function(e){if(x0==null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)ir(dx<0?i+1:i-1);x0=null});
+  st.addEventListener('mouseenter',function(){if(matchMedia('(hover:hover)').matches)setP(true)});
+  st.addEventListener('mouseleave',function(){if(matchMedia('(hover:hover)').matches)setP(false)});
+  if('IntersectionObserver' in window){new IntersectionObserver(function(e){visible=e[0].isIntersecting;t0=performance.now()},{threshold:.35}).observe(st);}else visible=true;
+  ir(0);raf=requestAnimationFrame(tick);
+})();
+
+/* ---- TikTok ---- */
+(function(){
+  var grid=document.getElementById('tk-grid');if(!grid)return;
+  var items=grid.querySelectorAll('li'),fb=document.querySelectorAll('.tk-filtros button');
+  fb.forEach(function(b){b.onclick=function(){var f=b.dataset.f;
+    fb.forEach(function(o){o.setAttribute('aria-pressed',o===b?'true':'false')});
+    var k=0;items.forEach(function(li){var ok=f==='todos'||li.dataset.cat===f;li.hidden=!ok;li.classList.remove('entra');
+      if(ok){void li.offsetWidth;li.style.animationDelay=(k++*40)+'ms';li.classList.add('entra')}});}});
+  grid.addEventListener('pointermove',function(e){var c=e.target.closest('.tk-card');if(!c)return;var r=c.getBoundingClientRect();
+    c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')});
+  var dlg=document.getElementById('tk-modal'),fr=document.getElementById('tk-frame'),ext=document.getElementById('tk-ext');
+  var U='https://www.tiktok.com/@juanpablorinconabogados/video/';
+  function cerrar(){fr.innerHTML='';if(dlg.open)dlg.close()}
+  grid.addEventListener('click',function(e){var c=e.target.closest('.tk-card');if(!c)return;var id=c.dataset.id;
+    ext.href=U+id;
+    if(!dlg.showModal){window.open(U+id,'_blank','noopener');return}
+    fr.innerHTML='<iframe src="https://www.tiktok.com/player/v1/'+id+'?autoplay=1&rel=0&description=1" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen title="Video de TikTok"></iframe>';
+    dlg.showModal();});
+  dlg.querySelector('.tk-cerrar').onclick=cerrar;
+  dlg.addEventListener('click',function(e){if(e.target===dlg)cerrar()});
+  dlg.addEventListener('close',function(){fr.innerHTML=''});
 })();
 </script>
 
