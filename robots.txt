@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /Juan%20Pablo%20Rinc%C3%B3n%20Abogados/
+Disallow: /assets/
 
 Sitemap: https://juanpablorinconabogados.com/sitemap.xml

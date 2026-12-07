@@ -1,6 +1,14 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><link rel="icon" type="image/png" href="img/favicon.png"></head><body>
+<!doctype html>
+<html lang="es" class="sin-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/favicon.png">
+<script>document.documentElement.className="js"</script>
 <title>Juan Pablo Rincón Cardona | Abogado penalista en Medellín – Juan Pablo Rincón Abogados</title>
-<meta name="description" content="Firma de abogados en Laureles, Medellín, dirigida por Juan Pablo Rincón Cardona, especialista en derecho procesal penal. Defensa penal, víctimas, extinción de dominio, laboral, civil y sucesiones. Citas: 316 146 7923.">
+<meta name="description" content="Firma de abogados en Laureles, Medellín, dirigida por Juan Pablo Rincón Cardona, especialista en derecho procesal penal. Defensa penal, víctimas y extinción de dominio, y abogados para laboral, civil y sucesiones. Citas: 316 146 7923.">
 <link rel="canonical" href="https://juanpablorinconabogados.com/">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
@@ -27,12 +35,15 @@
     "addressCountry": "CO"
   },
   "areaServed": "Colombia",
+  "hasMap": "https://maps.app.goo.gl/oepVBKGpDa2KkF6n8",
+  "sameAs": ["https://www.instagram.com/juanpablorincon31"],
   "founder": {
     "@type": "Person",
     "name": "Juan Pablo Rincón Cardona",
     "jobTitle": "Abogado, especialista en derecho procesal penal"
   },
-  "knowsAbout": ["Derecho penal", "Extinción de dominio", "Derecho constitucional", "Derecho laboral", "Derecho comercial", "Derecho civil", "Sucesiones", "Derecho inmobiliario"]
+  "knowsAbout": ["Derecho penal", "Extinción de dominio", "Derecho constitucional", "Derecho laboral", "Derecho comercial", "Derecho civil", "Sucesiones", "Derecho inmobiliario"],
+  "slogan": "Cuando el asunto es serio, cuente con nosotros."
 }
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -67,8 +78,9 @@ body{
 }
 
 /* ---------- Animaciones de scroll ---------- */
-.fade-in{opacity:0;transform:translateY(30px);transition:opacity 0.8s ease,transform 0.8s ease}
-.fade-in.visible{opacity:1;transform:translateY(0)}
+.js .fade-in{opacity:0;transform:translateY(30px);transition:opacity 0.8s ease,transform 0.8s ease}
+.js .fade-in.visible{opacity:1;transform:translateY(0)}
+@media (prefers-reduced-motion:reduce){.js .fade-in{opacity:1;transform:none;transition:none}}
 
 @keyframes fadeInUp {
   from{opacity:0;transform:translateY(40px)}
@@ -141,11 +153,11 @@ h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05;text-wrap:bal
 }
 .barra .pag{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:10px}
 .barra img{height:64px;width:auto;display:block}
-.barra nav{display:none;gap:34px}
+.barra nav{display:none;gap:26px}
 .barra nav a{font-size:11.5px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;color:var(--texto-2);transition:color .2s}
 .barra nav a:hover{color:var(--marfil)}
-.barra .btn{padding:13px 18px;font-size:11px}
-@media (min-width:980px){.barra nav{display:flex}}
+.barra .btn{padding:13px 18px;font-size:11px;white-space:nowrap;flex:none}
+
 
 /* ---------- Inicio ---------- */
 .inicio{position:relative;overflow:hidden;border-bottom:1px solid var(--linea)}
@@ -185,7 +197,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05;text-wrap:bal
 .inicio .dato b{color:var(--marfil);font-weight:500}
 .indice{min-width:0;display:grid;grid-template-columns:minmax(0,1fr);column-gap:40px}
 @media (min-width:640px){.indice{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (min-width:1040px){.indice{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:1040px){.indice{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .indice a{
   display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:16px;align-items:baseline;
   padding:14px 0;border-bottom:1px solid var(--linea);text-decoration:none;color:var(--marfil);
@@ -380,6 +392,38 @@ h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05;text-wrap:bal
 .resena-google img{height:20px;width:auto}
 .resena-google span{font-size:12px;color:var(--texto-2)}
 
+/* ---------- Preguntas ---------- */
+.preguntas{border-top:1px solid var(--linea-fuerte)}
+.pregunta{border-bottom:1px solid var(--linea)}
+.pregunta summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;padding:20px 0;font-family:var(--serif);font-size:clamp(21px,2.2vw,26px);line-height:1.25}
+.pregunta summary::-webkit-details-marker{display:none}
+.pregunta summary::after{content:"+";font-family:var(--sans);font-weight:300;font-size:26px;line-height:1;color:var(--plata-clara);transition:transform .3s}
+.pregunta[open] summary::after{transform:rotate(45deg)}
+.pregunta p{padding:0 0 22px;color:var(--texto-2);max-width:70ch}
+
+/* ---------- Mapa ---------- */
+.mapa{padding:0!important;border-bottom:0!important}
+.mapa iframe{display:block;width:100%;height:260px;border:1px solid var(--linea-fuerte);filter:grayscale(1) invert(.92) contrast(.9)}
+
+/* ---------- WhatsApp flotante ---------- */
+.wa-flot{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));z-index:30;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#25d366;color:#fff;box-shadow:0 10px 30px rgba(0,0,0,.45);transition:transform .25s}
+.wa-flot:hover{transform:scale(1.08)}
+
+/* ---------- Menú en celular ---------- */
+@media (min-width:1240px){.barra nav{display:flex}.barra nav a{white-space:nowrap}}
+@media (max-width:1239px){
+  .barra .pag{flex-wrap:wrap;row-gap:6px}
+  .barra img{height:52px}
+  .barra nav{display:flex;order:3;width:100%;gap:22px;overflow-x:auto;padding:4px 0 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .barra nav::-webkit-scrollbar{display:none}
+  .barra nav a{white-space:nowrap;font-size:10.5px}
+}
+html{scroll-padding-top:150px}
+.areas [role=tab]{z-index:0}
+@media (min-width:860px){.areas [role=tab][aria-selected=true]::before{width:0}}
+@media (min-width:1240px){.barra nav{gap:22px}.barra nav a{letter-spacing:.13em}}
+@media (min-width:1240px){html{scroll-padding-top:100px}}
+
 /* ---------- Pie ---------- */
 footer{padding-block:56px 44px}
 footer .pag{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
@@ -389,17 +433,76 @@ footer p{font-size:12.5px;color:var(--texto-2);max-width:86ch}
 footer p + p{margin-top:12px}
 footer b{color:var(--marfil);font-weight:500}
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "¿Qué debo hacer si capturan a un familiar?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No dé declaraciones sin abogado, pregunte el motivo de la captura y a dónde llevan a la persona, y escriba de inmediato a la secretaría. La persona capturada debe ser puesta a disposición de un juez de control de garantías dentro de las 36 horas siguientes."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Me pueden quitar un bien si no he cometido ningún delito?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Puede ocurrir, porque la extinción de dominio se dirige contra el bien y no contra la persona, y no exige una condena penal. Por eso el propietario o el tercero de buena fe tiene que demostrar dentro del proceso el origen lícito del bien o su buena fe exenta de culpa."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Qué es el control de legalidad en extinción de dominio?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Es la petición para que un juez revise si la suspensión del poder dispositivo, el embargo o el secuestro de un bien se decretaron con fundamento suficiente y si son necesarios y proporcionales. Se presenta ante la Fiscalía, que remite la carpeta al juez. Si prospera, las medidas se levantan."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Representan también a las víctimas?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sí. Representamos a víctimas en el proceso penal, incluido el incidente de reparación integral, y acompañamos reclamaciones ante la Unidad para las Víctimas."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Atienden casos fuera de Medellín?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sí. La oficina está en Laureles, Medellín, y atendemos consultas virtuales y procesos en otras ciudades del país."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Cómo se fijan los honorarios?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Después de la consulta usted recibe una oferta de servicios por escrito con el alcance del encargo, los honorarios, la forma de pago y el plazo estimado. Nada se firma antes de que usted la conozca."
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
 
 <header class="barra">
   <div class="pag">
-    <a href="#inicio" aria-label="Juan Pablo Rincón Abogados, inicio"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAaQAAAErCAYAAACRqvc4AAAfCklEQVR4nO3d7ZWyTNet4fm84w6gQiAEQiAEQiAEQjAEQzAEQyAEQiCEysD9o4pdNJd2Kyzk6zzGYGCLLqqxmylfxf8ej4cAAFjb/63dAAAAJAIJALARBBIAYBMIJADAJhBIAIBNIJAAAJtAIAEANoFAAgBsAoEEANgEAgkAsAkEEgBgEwgkAMAmEEgAgE0gkAAAm0AgAQA2gUACAGwCgQQA2AQCCQCwCf+t3QDMdpXkDOv5L7/vr/d6SbcZtQHsxP8ej8fabcA8raRs5TYsLdO8wAOwA2wh7V8tqVJYabvBsFd+MHQKgetXaguAL2IL6ZgyhVDKJZWSitVa8rdmMHiFEAJwQgTSOWQKW1H1qq346apwbKhbtRUANoNAOpdMIQiKFdvQKARjt2IbAGwQp32fS6ewC++y0vyvcf7dSvMHsGFsIZ1Xqe+eTl1/eX4AdoYtpPO6KxxX+oaLCCMAfyCQzu2u5U90uCnsqgOAX7HLDlIIjXKBuq22fco5gA0hkCCFa5Za2V9QW8S6APAndtlBWqa/uLsIIwAfYAsJvUy2AZLL9vTuQuFYlI8/O8PaS/Nfru0Hz/ePu8GwZHuAyejLDr1O4aLVwqDWXfbXGmU6fiey3+CVPutWqcsmYHUEEoZa2QWStZvCijRXCic3GOM9TmEZ5oPnmsHQfrU1wACBhKHWqI43qjPWxGHIKYRSrhCmhQioTxVKX0RahS8Ud9GjBr6MY0gYyvXvCn+K0qjOFE7h2qp6pfkfyV1hy7RZtRU4Dc6yw5BfuwEGvELPEIX4hj9XqRBKjZa5Tg34gUDCkF+7AYZahVBqVm3FMeRKW0rFiu3AwbHLDkNONhfIltpWENy17IrUG9ZyhrWW0ohbiGABBBLGOh0vkKRlQqnSv7dY909e94qb8Lpnj91gyJTOpMs+aMsUF9FPIQwRSBjrdMxAcgptyoxrbplTCOFSyx0DahWCuVuoPk6EY0gY82s3YCFe9rfbcMb1rHml24zk+tnThZVcKZSAWQgknEmr8+5i6hR2seVx7I3rX3XeZQsjBBLO5qrjbgW+wyssg1z2HepWC9TEiRBIGPNrN2BhXst0bbQ3XuFMuVK2n3mpcKzOGdbESRBIOKP72g3YkEZ2PXT0coVl7Axr4gQIJJxRu3YDNsYr9cpgJRe77/AhAgln5MVpys9Usg2RwrgeDo5Awln5tRuwUbVst5RKhbP6gD8RSDgrv3YDNqyS7W7NWnTOijcQSDgrv3YDNq6S7TK6ipMc8AcCCWN+7QZ8iV+7ARvXyfaeUk4cT8IfCCSclV+7ATtwl/1JDqVhPRwMgQTgNxex6w5fQiDhrPzaDdgJL9uz5Jy4vTxeIJCAafzaDfiim2yv26rFVhKeIJAAvONiXK82rocDIJAAvOMu262kyrAWDoJAwhL82g14g1+7ATt0NazlRChhhEAC8K67bIO8MqyFAyCQALzLy75H8MywHnaOQALwibtxvdK4HnaMQALwiUa2JzeUhrWwcwQSgE81hrVysdsOEYEE4FONcb3CuB52ikDCWfm1G7BjjXG9wrgedopAAvApL9vjSLlhLewYgQRgitawViaOI0EEEoBpWuN6uXE97BCBBGCKzrheZlwPO0QgAZiiM66XG9fDDhFIAKbojOs543rYIQIJwBRetqGUGdbCThFIAKbq1m4AjoVAAjCVN6zlxG670yOQgOn82g1YWbd2A3AsBBKAqbxhLWdYCztFIAGYyq/dABwLgQRgKr92A3AsBBKALfBrNwDrI5AATOXXbgCOhUACsAVeBNzpEUgApnJrNwDHQiBhCX7tBmB3/NoNwPoIJABTOcNanWEt7BSBBGAqZ1jLG9bCThFIAKbKDGt1hrWwUwQSxvzaDcBuOMNanWEt7BSBBEzj127ABmSGtTrDWtgpAgnAVJlRHS8CCSKQAEyTyW6XXSe2OCECCcA0uWGt1rAWdoxAAjBFblirNayFHSOQAExRGNZqDGthxwgkAJ9ysttC6sQJDYgIJACfKgxrNYa1sHMEEoBPlYa17oa1sHMEEs7Kr92AnXKy20LqxBYSBggkLMGv3QAsppDd9Ud3ozo4CAIJwCcqw1o3w1o4AAIJwLty2e2uu4uz6zBCIAF4V21Y62pYCwdBIAF4Ry67s+sa0TsDniCQYM2v3QAs4mJY62pYCwdCIGHMr90AbE4pu2NHjTjVGy8QSAB+42S7RXMxrIWDIZAA/OYm2+uOWqNaOCACCUvwazcAJq6y7beuNqyFAyKQcFZ+7QZsXC3bi2AvYpnjDwQSgLFatsd6WnFmHd7w39oNALApF9nvWquM6+GgCCSM+ZXfj/VcZR8etegiCG8ikAA4hbPpCuO6d9GBKj7AMSSclV+7ARtRKBzjKYzrdmJXHT5EIMGaX7sBeItT2EV3l911Rj0v27vK4iTYZYcxv3YDsCinsOVSyz6IeqU4boQJCCRY69ZuwJv82g1YgVPYIsoXnEcpemPARP97PB5rtwHb4iRlcXB671u0j0MXB2/cpqXk+vk7usE0/+Tx+LnOvEXLc3r+mT577lNe+1wm2AgCCQCwCZzUAADYBAIJALAJBBIAJLnC8VOsgEACgKBSuJttvmorToyTGgAgnGXYKlwsfF2xHadGIAFAutyhXbUVJ7fkLrtC8/qyyvS6+5F8Zu0hp9AB5Kt5farQ7xcflpp3zUemsFuhjeObbLtpKWTbnUyt0NZWqb2VQf1Cy/SVliu0sVW4pqZZaD6fyhU+l0bLfO5zXBXa9kwmu3bWCr97F4e75vfBlyl93n3tq2yOI131+hbwTtv5/Lbj8XgsNTSPx8PPeH8d3++eTLvGablBOy+xln88HplBvXZQb9y+LD5fGrW3Gzy+G39uVvWGy2P4uJu5vPtaFm3sh2rU1ttgPlbLw+JzbweffTtzOVp+xs+WUb9M59R3j/R32f/O/TKoZ9TNRzWbwXLtHvPWL9nj9//N+vF6/XbaYemTGvyM97rR+Nm0bEb9vk41+LmeWa+v2buOpmWj8Zz6ZayTK31TLGfUVayRP3lsoVQ6g+mmf5f9p5xse4TIFT4vr9TWavB8Idu7qH7KxfFNP5djpnnHPC56vXXzqUL//g+50XiKm9KWaxYf55r/u9/juIr1iljzorTnZCo3eFzo9XLJZszjcPZwlp2bOO0dpdKKsZHNrqShXD9Xum40nqJ/bxvHndKKMptRV0r/NGUcX56+6jMujts49rJbAVqq4vii8LcwdFFod63lOiR9Vzd4fI3jbEa9QmlFPJUbPL7MrDWWK90io5bdl5BSod0X/fv3eFX4G8g0fZegG/180c/l4l687tT2GkjPnpuiVlpB3uJz5cyaTuGfp4o/X7T8t6F+Xt2MGpnS8aMmDoXslvVFYdlelJb17ekr/+Zk/4+cx3H7YnoTx4XxfD/lBo/LOG6N6055b6v0heZqWL+I4/vE97+Sx3H7Yno/v2zmfDo9Xy5uNIb2G0gWcoU/tnv8uYnjyqC2Vwo5p/SH6EbjOSqlAKnjPJuZ9aR/w6KSjSrWrBV+/0Y2HXE6gxpSWvH4F9O70eu+zcVxpXQSwUWhvRfD+lN5hc+30c8TTubW7d/fzazzqu4rlvO7yX65HNJeA6l/zs+oWw1qFUrfNnPZrXRqhT/sMtb1RnWltKuhUPpjn1O/HIwLpWVQzag5dI21LgrtLLSts4z82g14k1P6MiKlv7G5vEEN6efWgDOo5+PYotYnrOdXx/FlgdqHseWTGnrul2ndjJplfFwqrNivg+ml7NRxfJXNSQI+jm9KwVFq3kqpryOFld1dP49L5TNq925Ky7mKz12evnIdXRy7F9PzOG4XbscrPo7vSsdUpO0dFO+UPtebUnC6ifXaOC5+ec0UXRxnL6bnRvPxg/ldlPYO5KPp0LKB5Ga+v4vj/Mm0TOGDbCfWLvRzv3eltCtEmr9V4AePG6XrksqZdaW0XC8K7fcvXveJKo5vSsuikv1uzF4Xx8647hz3OK6eTMuUtkAbo/lN1cahlO2JFt7w/VeFz7jQ/BV7q3TmYzGz1lATx9WTaW7wfDuxvh+NpbBcWqV7jWFky1tITRyXSv90mdJxmduM2tVgfFNYGd2VdoNlsv3mWctuxWlVp+eUtrBqpWVxV1pOpcF8KqXP8hafu8+s6QZ1c80/tbhT+mKSKS2bJr6mnlHfmlf6v7is2I5XaqM6XumL4k3py2Q/TNUqban0Y6d0GYVTumB2Dj/6uf5j+rkteJHTqwvCPhnKx8+LP/vhNqOmizWaF9OLOL2aWL970b588LuUM9p/edheEFr+8fveZrb52ec39zP8re7Uz02PcDFj86JubbjMpwz95zD+/a7x+WJi3ftj/t9T9+LzvAyW39T2jX//4dA95l0U7Aa//3i4zmxv9nj9d1MP5uNmzudQw1J92Tmlrj0qg1qZfp7I0M6smev3W23/NX1qbaf5/WVZ1BjKlHZfvlIoddfyqWL0s4/j3+b3jkz/nrXoZXML9b6208/bs68pVzr+MFZo+v9FFsfdhPf2cr1e7rnS39ez6Z/I9O9t5ruZNYd1nWw/71yvP5PccD6HsVQgXZXOqLouMQMAwLFYH0OqFFK/H9+N6wMADsp6CynXz7OROsviAIDj4n5IAIBN2ENPDQCAEyCQAACbQCABADaBQAIAbAKBBADYBALp2DLZd+JoXW/PnOyXsTOu99e8gM0gkI6nULgg2St0W9IpdRY51zXWzA1qOaWeq/vhrvldTeVP6jYKnVpmM2sP53FXWLZtHPfzmOsaaxYv5tvI5rPM4nxuBrUAEwTSsVRK98u5K6zcGtl8i89jfSe77qCyODRKtyu4av6Kva97V/r9L/p5H5qpCqUbIt6V7t6ax3lcZtbPFJZxX3M8LZdNsNZKvZkXBvWA2bgw9jgypQ4sC9n3knHTz9tQ5DPn4eL7r0or8VwpnPKJdfsaF/0MzlrpHlLFxNpSup9NoZ8dZ+ZKW6K5pi+bvn7/uBhMK5U+h2ZifSkte6/UYWs5ox5ggi2k4yjj+Cr7MHJKd9atRvObU1P62QN0q9B2p+n693aj569KW0j5xNqF0pZXO5rWKvXdWE6sL6UepxulrdLhNAvVYHzTzzsGA6shkI4jj+P7ArWrOL4pHZ+qnr7yc/ngcaG0C28u/+S525N5fqKI4+bF9P75qfV7Xmm35UX2Jx9USqF3GzwHrIpAOh6/QM1aP2/ffVM6njFXqXTiwT3O52JQ9xkfx27i+7M3Xze1/lCnFEZXg3q9XGkrT0pbepXhPIBJCCT8pVBawV4UVlxF/LmeUdcNHmdK4VZr/rGpV7I49jPqv2NOfTd4/1UhMEqlXvTnquK4UDqu1s+3MKgPTEYgHUcXx6Vx3SqOncIK7KoUHqXmbw10CkFRx5/rF6+zUMZxO/H9/fvyF9P756fW7/nB4zqOb5ofGE5pGWQKYVQPplcz6wOzEEjH0cRxLbtjDk5hBeYVVlblYGjja8qZ82hi/VscctmEkh/9XCqdfdhOrHkf1HKjaU5pWdw1jx88bhW+BDjND4xC6fqvWumzrOP0UlwsixX9t3YDYKZRWKFXSisxr7SCuU6oWQ7eex9Nq5VOF75NqN3zg8eXWO8Sa3p9zsVxpXQKda60dVFNqNnrlLYSW/1cxrXS8Z5uxjykf3/vi0L785l1q8G4G03Llb503GbOB5iE65CO56p/V7qdph2DuCudJv3svY3SdTefcgrtqvQz7HKlcK0n1K30b/h6pWuTugk1x8pYKxvN46b5J2Q0ev4FIIvPZfp3mb3DKfUoUT6ZnsVp7YvpwOIIpGNyen09zicyhRWt/+M1U+fx6r1OaQX6KafU7t6UOu/IlE5CsJpHX++VXNN3Of71Xqdpyz2b8B7gHwQSgLlahS22y6qtwO5xUgOAOZzSWZLViu3AARBIAOaoBo+v4vgTZmCXHYCpnMLuOjd6vtIyXVjh4NhCAjCF0+v7bN1k060UToZAAvCpUn/fW+ouehDHh9hlh7Fc/5427Ufj8eOx36ZthdO8rni8bHol35JM6dRvN5rmlC4wzt6s5/X6GjbgHwQSxu6at6LutI/dNaXm90iQ6TgrW6fnx4Pm6mTXMSwOjl12GPNrNwCr8FrmtO1MnOCANxFIGHNrNwCrabRMb+u5CCW8gUACMHST7Q0Be8VCdXEgBBKAsYuW2aKpRPdC+AWBBOCZSsucRVhr2ZswYscIJACvVFqmF++L6PcOTxBIAF7xSncMtnbV/Fuy42AIJAC/6bRch6l37eOaNXwJgQRrfu0GwFyr5Xax3UUoISKQALzjrmVORnCi3ztEBBKAd920zLVETq97DseJEEgAPnHR/D4An8lEbw6nRyBhzK3dAGxerWWuUcpFKJ0agQRgilLhZAdrhZbZAsMOEEgYc2s3ALtRapkLZ0vR790pEUgApvIKWzTdArUr0e/d6RBIGHNrNwC74rVcbw616PfuVAgkDDmDGt6gxl64tRuwEZ2WuyvsRfR7dxoEEoacWMlimk7LBcdVy3VfhA0hkHBWbu0GHFCj5ULpJjpjPTwCCUPOoIY3qIH9umu54z530e/doRFIGMrWbsDOuLUbsFE3LXeG3F2E0mERSBhyBjW8QQ3s31XLXODqRGesh0UgYSgzqOENanyDW7sBJ1Brma6AnOiM9ZAIJAw5gxqdQY29cGs3YAcqLdPvXRbrugVqYyUEEoYygxqdQY1vcGs34ERKLdPvXSY6Yz0UAglDmUENb1DjG9xGapxFqWW+rOQilA6DQELPaf4K1utcW0gWNc7Ca7kuhgrRQ/ghEEjoOc1fwXbazxZStpEaZ9JpuR4XShFKu0cgoZcZ1OgManyLM6iRGdQ4m1bL9eZQittW7BqBhF5uUKM1qPENmWzCpDCocUZ3LdebQyVuW7FbBBJ6mUGN1qDGN+RGdZwIpaluWm5rpha3rdglAgm93KBGa1DjGyrDWqVhrbO5aLnjPhdx24rd+d/j8Vi7DVifUwgTN6NGq31sLWSyD85M+zmZY4tuWi7Ya3Gyw26whQQprFDdzBrt7FZ8x3WBmpcFap5JpeX+fq5iK3Y3CCRINrvrGoMaSyu1zFZcJXqgnqvUcmdp3rSPrffTI5Ag2fyztgY1lpRp2V03S9Y+A6/lLpyVwpl9xUK1YYRAgjT/232rbV+D5LR89zKZCKW5Oi27e+0utmQ3jUBCpvmnfDezW7GcTKF92RfmVYpQmqsVoXRaBBJKgxqNQY0l5PpeGPVKca+euRotd8q2Ezf42ywCCcXM93ttM5BqrXe/nELLdpFzBnctd/ai0/e/qOANBNK5ZZofSPfZrbDjFIKo1fqnYjuFU44bcdrxVFct15uDE1tKm8OFsedWa/6Ku9B6Z9g5hRVKruVO6bbiFVaAjcLy8uJi2nfdtFyodwp/N36h+vgAgXRujeYd4G31vRDIlcLTxXGm/R6r8fp5ZmKn8AXBf70l+3DXcn9rnQilTSCQzivX/GM/lb63y+6i43eYWWqbx+O2wGnZ4z6dCKXV/bd2A7Caaub7vb57/OgW5+mUtorcYPrw8bOf96BbuwEb5pUC2y1QP1P4ey5FKK2GLaRzcprfmepF3AwN35dr2a3IVoTSajjL7pwqzQsjLy4AxTpaLXvWYi6uI1sNgXRO1cz338Q3SKyn0bLHE3MRSqsgkM6n0rwDw17sqsP6blr2WrNchNLXEUjnU898/1VsHWEbrlr2y1EuQumrOKnhXCrN+wfuRMeU2J6blj2u1IlTwr+CQDoPp/ln1lXaVldBQO+uZS/S7kQoLY5ddudx0bwwakQYYbtKLXs6eKb1Ous9DbaQziHX/H/WTHw7xPY1Wna3cqdlb7d+amwhncNt5vtrEUbYh1LLdvabiVtXLIZAOr6b5v3z3MVFsNgPr+W3YJyW3xI7JQLp2C6ad/ZRp+N3aIrj8QonIHQLzsOJ26GbI5COq9L8MKnErjrsk9d3QqnRtu/DtSsE0jFVmn/BYKX1brwHWPD6zg0k7+KuwCYIpOOpND+MLuIUbxyD1/InOkjhOGu18DwOj0A6llrzw+hqUAPYEq/vhNJVHHOdheuQjuOq+d/QLiKMcGx3LX/M56plO349LAJp/zKF3QX5zDq1OL0b53DT8sd87mIX3sfYZbdvpeZfD+FjndvMtgB7UWn5Y6Sl6Cn8YwTSPmUKAXLT/P7pci3bBxiwRZWW/xJWKIRStvB8DoNddvviFHat1Qa1LuJ4EVBr+eM9Xt85qWL3CKR9yBW+0VUGtRqFf8DWoBZwBJW+8+WsEpdT/IpA2i6n8K2qkk33JF4hiG4GtYCjKfSdsLiIPRMvEUifKZROJGhl3y1JNphHYVj3Km49Dvwl1/zOiN9xF2fgPUUgvc/p3zuudvG54eA/rFko/CP0Y0tXhX+wzrgucFRO3+k0tVUIpW7h+ewKgfS+XO+djeYV/sj8YOi5wTjXMqeEeoUQuootImCqm77TP10ljiv9fwTSZyrZHdOx1ij8Yd9FEAEWan2nx4Wb6HJIEoE0Va4QTIXWvcagVQqhbsV2AEdVaP71fu9oFUKpXXg+m0YgzZcrnYSQLzwvr/AH24gQAr4lk033XO+46MRn4RFItpzCH20/ZHFwH9Two6FVOnmiE7vjgLVc9Z2z4xqFraXuC/PaFALpO7I4di+m+xdjANtS6nvX8l10sq0lAgkAPpMpBEXxhXm1CsHUfGFeqyOQAGCaWt+779E9zqv70vxWQSABwHS5wtZS/qX5XXXgawwJJACYr46D+8K8vA568TuBBAA2MoXdauWX5ucVduVddZBdeQQSANjKFYKp+OI87wpbTc0X52mOQAKAZRQKwZR/cZ6dQjDdtcOtJgIJAJZVKhxfyr8830YhmBrtJJwIJAD4jkIhmIoV5t0qhVO7wvzfQiABwHflCl0QlfrOWXljXun+bY3C1lO3Qjv+QSABwDqcQihVWv+WNl4pmDqlvjS70evcaGhleD8nAgkA1pcrhFOpdW9p86lGhqe5E0gAsC25vndLm7lqGXY2SyABwHZlCsFUKN3SZi1e6VY4jdItccwQSACwH5lCMBWDx5L9yRFeKXAa/Ty2tBgCCQD2zSkF0vDxcPor/snjTiv1kUcgAQA24f/WbgAAABKBBADYCAIJALAJ/63dAGxOpXD2zlWfHdjMFK5JeKZVuJr7k3pSuh4jH9VpP6zTK5W6a/Gxzm1CuyT75dS35z6hLX3dUqmftE6p77JP61RKy7xT6qQTWBQnNWAoU1rZXxRWtu8qlEKnU1rpu1jXK6wwW73nqrBilNJZP3n8uYnT/Adtuw3a1Lcvi9Mv+ux3zWSznPyopuJztT4LgItSyHX6uaxahWXVvVGnVLrIsY1jF9t2V/o8gGU8Hg8Ghn64Ph6P7vF43OP4k/fmj8fDPx6P8pdpzZu1bvH1l8fj4UbTqg9r9fPuHo9HMZrm4ryuX1xOxR/LqYnTqw/a4uN4vKzKOK19Mu3Z0C/X8WvzOHzyezIwfDys3gCGzQzukUIge7xeab4a8sfvK9L7472Vdxnr1DNf0w9tnK8zXk71xOVUvPGeJr7mrzb3ta4zX6PB7/Lq82NgWHzgpAb0qji+KXUPcplQxz95LlPYVdW+8f461rj+8pq7QhvrP2rlmnac5zdVHN+Url6/GNXu9fXKN9vy2/wbpV2cv/FxXGtfnXviQAgk9Gr9vLPkVSlI3uEGdW4KodEPbaxbvVEn13vB1ej5VenjWv1rf/NbjbE61vPx54s+W07vaOP4r5q53ruqvonj7JfXeKUwapW+kPzVBsAMgQQpnXlWD567a9q3f6d/V/Cd0tlbVrxRnavePxOtkt1y+o1f6LV/uSmE3EU/T65oRTDhCzjtG1JamRaj5zulXobbP2r4Qa37i3lclHoKfqXTe7uMCv17ptqzWtLv7Xdvzk9KQVQ8mU8R63SaL4/j9o/X9fN9t55/47WdQkhfFZZNER/flc6WBBbBFhIKpRXNZTTk8TX1B/Xci+evg/n95qZ0Tc0reRzuf9RqlL7p/8b/MV16bzld3qjzjjqO73+87jZ6/TOZwrJs9HmYeP083Tv/8P3ARwgk1ErXrWRPhpvSLr13+BfPl3Hc/fH+a3xNP9+xXOk6nssb7amVrqNxT6a7F8+PXbT8cnIKv3+ptBx+c1cImoue7w7NlbZG6z9qZfE17sm0Io7/ag8wCxfGnluutEK7vnhNptSjQf1LrULpeEP7ZD653j8W4WKtXKmngGGdTmEFPJ7PK5XS79coXRhbDOZV/fL+XMssp270/jw+vur9rS0X51no+bLyCr9bo9/lg9c0+nliRa6/fy9gNgLp3GqFFU6l33fnXPXebrRrfOxG0zqFlfDt7ZYFlX52HdTXuT557V8ypd/X6WdXPfc/3tu/r9Jyy8krBMFN07ZESv3b5c9dn3WNlCkt875tXaxxm9Am4CMEEgBgEziGBADYBAIJALAJBBIAYBMIJADAJhBIAIBNIJAAAJtAIAEANoFAAgBsAoEEANgEAgkAsAkEEgBgEwgkAMAmEEgAgE0gkAAAm0AgAQA2gUACAGwCgQQA2AQCCQCwCQQSAGATCCQAwCYQSACATfh/0kXvCZz8o8QAAAAASUVORK5CYII=" alt="Juan Pablo Rincón Cardona Abogados" width="420" height="299"></a>
+    <a href="#inicio" aria-label="Juan Pablo Rincón Abogados, inicio"><img src="img/logo.png" alt="Juan Pablo Rincón Abogados" width="420" height="299" fetchpriority="high"></a>
     <nav aria-label="Secciones">
       <a href="#areas">Áreas</a>
       <a href="#urgencias">Urgencias penales</a>
-      <a href="#metodo">Cómo trabajamos</a>
+      <a href="#extincion">Extinción de dominio</a>
       <a href="#programa">Programa</a>
       <a href="#firma">El director</a>
       <a href="#resenas">Reseñas</a>
+      <a href="#preguntas">Preguntas</a>
     </nav>
     <a class="btn" href="#contacto">Agendar cita</a>
   </div>
@@ -411,19 +514,19 @@ footer b{color:var(--marfil);font-weight:500}
     <div class="sube">
       <span class="rot">Juan Pablo Rincón Abogados · Medellín</span>
       <h1>Cuando el asunto es serio, <em>cuente con nosotros.</em></h1>
-      <p class="entrada">Una firma dirigida por Juan Pablo Rincón Cardona, con abogados especialistas en cada área, para los momentos en que una decisión jurídica pesa: una captura, una demanda, una herencia, un contrato, un inmueble.</p>
+      <p class="entrada">Una firma dirigida por Juan Pablo Rincón Cardona, especializada en derecho penal y extinción de dominio, con abogados especialistas en cada área para los momentos en que una decisión jurídica pesa: una captura, un bien embargado, una demanda, una herencia, un contrato.</p>
       <div class="acc">
         <a class="btn" href="#contacto">Escribir a la secretaría <span class="fl" aria-hidden="true">→</span></a>
         <a class="btn sec" href="#firma">Conocer al director</a>
       </div>
       <div class="cifras num">
         <div><b>+100</b><span>Clientes<br>representados</span></div>
-        <div><b>8</b><span>Áreas<br>de práctica</span></div>
+        <div><b>9</b><span>Áreas<br>de práctica</span></div>
       </div>
       <p class="dato">Atención con cita previa. Calle 33A No. 71A – 43, Laureles, Medellín.</p>
     </div>
     <figure class="foto sube r2">
-      <div class="img"><img src="img/director.jpg" alt="Juan Pablo Rincón Cardona, director de la firma, sentado en un sillón" width="724" height="1086"></div>
+      <div class="img"><img fetchpriority="high" src="img/director.jpg" alt="Juan Pablo Rincón Cardona, director de la firma, sentado en un sillón" width="724" height="1086"></div>
       <figcaption>
         <strong>Juan Pablo Rincón Cardona</strong>
         <span class="rot">Director · Especialista en derecho procesal penal</span>
@@ -431,9 +534,10 @@ footer b{color:var(--marfil);font-weight:500}
     </figure>
   </div>
   <div class="pag banda sube r3">
-    <span class="rot">Ocho componentes, una sola firma</span>
+    <span class="rot">Nueve componentes, una sola firma</span>
     <div class="indice">
-      <a href="#areas" data-area="penal"><span class="n">Penal</span><span class="fl" aria-hidden="true">→</span><span class="d">Defensa, víctimas y extinción de dominio</span></a>
+      <a href="#areas" data-area="penal"><span class="n">Penal</span><span class="fl" aria-hidden="true">→</span><span class="d">Defensa, víctimas y adolescentes</span></a>
+      <a href="#extincion" data-area="extincion"><span class="n">Extinción de dominio</span><span class="fl" aria-hidden="true">→</span><span class="d">Medidas cautelares, control de legalidad y oposición</span></a>
       <a href="#areas" data-area="constitucional"><span class="n">Constitucional</span><span class="fl" aria-hidden="true">→</span><span class="d">Tutelas, derechos de petición, habeas corpus</span></a>
       <a href="#areas" data-area="laboral"><span class="n">Laboral</span><span class="fl" aria-hidden="true">→</span><span class="d">Contratos, reglamentos y reclamaciones</span></a>
       <a href="#areas" data-area="comercial"><span class="n">Comercial</span><span class="fl" aria-hidden="true">→</span><span class="d">Contratos, sociedades y consumidor financiero</span></a>
@@ -511,6 +615,37 @@ footer b{color:var(--marfil);font-weight:500}
   </div>
 </section>
 
+<section class="sec-m fade-in" id="extincion">
+  <span class="rot">Extinción de dominio</span>
+  <div class="cuerpo">
+    <header>
+      <h2>Cuando el Estado persigue un bien, <em>se defiende el patrimonio.</em></h2>
+      <p class="entrada">La extinción de dominio es un proceso distinto del penal: no juzga a una persona, sino el origen o el uso de un bien. Puede recaer sobre una casa, un lote, un vehículo, un negocio o una cuenta aunque su propietario nunca haya sido condenado. Es una de las especialidades de la firma, y su director tiene diplomado en extinción de dominio de la Universidad Externado de Colombia.</p>
+    </header>
+    <div class="dos">
+      <div class="lista-t">
+        <h3>Lo que hacemos</h3>
+        <ol>
+          <li><b>1</b><span>Control de legalidad de las medidas cautelares.<small>Suspensión del poder dispositivo, embargo y secuestro. Se pide ante la Fiscalía, que remite la carpeta al juez. Artículos 111 y 113 de la Ley 1708 de 2014.</small></span></li>
+          <li><b>2</b><span>Oposición dentro del juicio.<small>Pruebas y argumentos ante el juez especializado de extinción de dominio.</small></span></li>
+          <li><b>3</b><span>Defensa del tercero de buena fe.<small>Compradores, herederos, acreedores y familiares que adquirieron o recibieron el bien sin relación con la actividad investigada.</small></span></li>
+          <li><b>4</b><span>Recursos y segunda instancia.<small>Ante la sala de extinción de dominio del tribunal.</small></span></li>
+        </ol>
+      </div>
+      <div class="lista-t">
+        <h3>Lo que conviene saber</h3>
+        <ul>
+          <li><b>·</b><span>Las medidas cautelares pueden decretarse antes de que exista demanda. Muchas veces el propietario se entera cuando ya están inscritas en el folio o el bien pasó a la Sociedad de Activos Especiales.</span></li>
+          <li><b>·</b><span>Las medidas decretadas antes de la demanda no pueden extenderse más de seis meses.<small>Artículo 89 de la Ley 1708 de 2014, modificado por la Ley 1849 de 2017.</small></span></li>
+          <li><b>·</b><span>El control de legalidad tiene una oportunidad limitada dentro del proceso. Revisar el caso a tiempo es lo que más pesa.</span></li>
+          <li><b>·</b><span>Actuamos ante los juzgados especializados de extinción de dominio de Medellín, Antioquia y Bogotá.</span></li>
+        </ul>
+      </div>
+    </div>
+    <div><a class="btn" id="wa-ed" href="https://wa.me/573161467923" target="_blank" rel="noopener">Consultar un caso de extinción de dominio <span class="fl" aria-hidden="true">→</span></a></div>
+  </div>
+</section>
+
 <section class="sec-m fade-in" id="metodo">
   <span class="rot">Cómo trabajamos</span>
   <div class="cuerpo">
@@ -585,7 +720,7 @@ footer b{color:var(--marfil);font-weight:500}
       <h2>Juan Pablo Rincón Cardona, <em>al frente de la firma.</em></h2>
     </header>
     <div class="firma">
-      <figure class="oleo"><img src="img/retrato-oleo.jpg" alt="Retrato al óleo de Juan Pablo Rincón Cardona en su despacho" width="900" height="1352"></figure>
+      <figure class="oleo"><img loading="lazy" decoding="async" src="img/retrato-oleo.jpg" alt="Retrato al óleo de Juan Pablo Rincón Cardona en su despacho" width="900" height="1352"></figure>
       <div class="txt">
         <p><b>Abogado especialista en derecho procesal penal.</b> Fundó y dirige Juan Pablo Rincón Abogados, con sede en Laureles, Medellín. Su ejercicio se ha concentrado en la defensa penal, la representación de víctimas y los procesos de extinción de dominio, y desde allí traza la estrategia de la firma.</p>
         <dl class="equipo">
@@ -617,14 +752,14 @@ footer b{color:var(--marfil);font-weight:500}
         <div class="estrellas">★★★★★</div>
         <p class="texto">Excelente atención y solución de parte del abogado Juan Pablo Rincón y su equipo de trabajo. Agradezco grandemente la solución brindada. Dios los bendiga🙏</p>
         <div class="autor">
-          <img src="https://ui-avatars.com/api/?name=Fernanda+R&background=C0C5CC&color=f5f5f5&size=96" alt="Fernanda R.">
+          <img loading="lazy" width="48" height="48" src="https://ui-avatars.com/api/?name=Fernanda+R&background=C0C5CC&color=f5f5f5&size=96" alt="Fernanda R.">
           <div class="info">
             <span class="nombre">Fernanda R.</span>
             <span class="fecha">Diciembre de 2026</span>
           </div>
         </div>
         <div class="resena-google">
-          <img src="https://www.google.com/favicon.ico" alt="Google">
+          <img loading="lazy" width="20" height="20" src="https://www.google.com/favicon.ico" alt="">
           <span>Google Maps</span>
         </div>
       </article>
@@ -632,14 +767,14 @@ footer b{color:var(--marfil);font-weight:500}
         <div class="estrellas">★★★★★</div>
         <p class="texto">Muy agradecida con el trabajo del doctor Juan Pablo Rincon y su equipo de trabajo, desde el primer día me brindaron confianza y profesionalismo. Me brindaron la solución que esperaba. Gracias por su empeño, súper recomendado ✨🤞🏽</p>
         <div class="autor">
-          <img src="https://ui-avatars.com/api/?name=Nally+P&background=C0C5CC&color=f5f5f5&size=96" alt="Nally P.">
+          <img loading="lazy" width="48" height="48" src="https://ui-avatars.com/api/?name=Nally+P&background=C0C5CC&color=f5f5f5&size=96" alt="Nally P.">
           <div class="info">
             <span class="nombre">Nally P.</span>
             <span class="fecha">Diciembre de 2026</span>
           </div>
         </div>
         <div class="resena-google">
-          <img src="https://www.google.com/favicon.ico" alt="Google">
+          <img loading="lazy" width="20" height="20" src="https://www.google.com/favicon.ico" alt="">
           <span>Google Maps</span>
         </div>
       </article>
@@ -647,20 +782,37 @@ footer b{color:var(--marfil);font-weight:500}
         <div class="estrellas">★★★★★</div>
         <p class="texto">Es un excelente abogado, muy profesional, atento y comprometido. Se toma el tiempo de escuchar, explicar las cosas con claridad y buscar siempre la mejor solución. Da mucha tranquilidad contar con alguien de tanta confianza. Gracias Juan por tu acompañamiento!</p>
         <div class="autor">
-          <img src="https://ui-avatars.com/api/?name=Paula+G&background=C0C5CC&color=f5f5f5&size=96" alt="Paula G.">
+          <img loading="lazy" width="48" height="48" src="https://ui-avatars.com/api/?name=Paula+G&background=C0C5CC&color=f5f5f5&size=96" alt="Paula G.">
           <div class="info">
             <span class="nombre">Paula G.</span>
             <span class="fecha">Diciembre de 2026</span>
           </div>
         </div>
         <div class="resena-google">
-          <img src="https://www.google.com/favicon.ico" alt="Google">
+          <img loading="lazy" width="20" height="20" src="https://www.google.com/favicon.ico" alt="">
           <span>Google Maps</span>
         </div>
       </article>
     </div>
     <div style="margin-top:32px">
-      <a class="btn sec" href="https://maps.google.com/?q=Juan+Pablo+Rincón+Abogados+Medellín" target="_blank" rel="noopener">Ver todas las reseñas en Google <span class="fl" aria-hidden="true">→</span></a>
+      <a class="btn sec" href="https://maps.app.goo.gl/oepVBKGpDa2KkF6n8" target="_blank" rel="noopener">Ver todas las reseñas en Google <span class="fl" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec-m fade-in" id="preguntas">
+  <span class="rot">Preguntas frecuentes</span>
+  <div class="cuerpo">
+    <header>
+      <h2>Lo que más nos preguntan <em>antes de la primera cita.</em></h2>
+    </header>
+    <div class="preguntas">
+      <details class="pregunta"><summary>¿Qué debo hacer si capturan a un familiar?</summary><p>No dé declaraciones sin abogado, pregunte el motivo de la captura y a dónde llevan a la persona, y escriba de inmediato a la secretaría. La persona capturada debe ser puesta a disposición de un juez de control de garantías dentro de las 36 horas siguientes.</p></details>
+      <details class="pregunta"><summary>¿Me pueden quitar un bien si no he cometido ningún delito?</summary><p>Puede ocurrir, porque la extinción de dominio se dirige contra el bien y no contra la persona, y no exige una condena penal. Por eso el propietario o el tercero de buena fe tiene que demostrar dentro del proceso el origen lícito del bien o su buena fe exenta de culpa.</p></details>
+      <details class="pregunta"><summary>¿Qué es el control de legalidad en extinción de dominio?</summary><p>Es la petición para que un juez revise si la suspensión del poder dispositivo, el embargo o el secuestro de un bien se decretaron con fundamento suficiente y si son necesarios y proporcionales. Se presenta ante la Fiscalía, que remite la carpeta al juez. Si prospera, las medidas se levantan.</p></details>
+      <details class="pregunta"><summary>¿Representan también a las víctimas?</summary><p>Sí. Representamos a víctimas en el proceso penal, incluido el incidente de reparación integral, y acompañamos reclamaciones ante la Unidad para las Víctimas.</p></details>
+      <details class="pregunta"><summary>¿Atienden casos fuera de Medellín?</summary><p>Sí. La oficina está en Laureles, Medellín, y atendemos consultas virtuales y procesos en otras ciudades del país.</p></details>
+      <details class="pregunta"><summary>¿Cómo se fijan los honorarios?</summary><p>Después de la consulta usted recibe una oferta de servicios por escrito con el alcance del encargo, los honorarios, la forma de pago y el plazo estimado. Nada se firma antes de que usted la conozca.</p></details>
     </div>
   </div>
 </section>
@@ -690,7 +842,8 @@ footer b{color:var(--marfil);font-weight:500}
         <div><dt class="rot">Secretaría · WhatsApp</dt><dd class="num">316 146 7923</dd><small>Canal de entrada para citas y consultas.</small></div>
         <div><dt class="rot">Celular del director</dt><dd class="num">301 744 5460</dd></div>
         <div><dt class="rot">Correo</dt><dd style="font-size:20px">juanpablorinconabogado@gmail.com</dd></div>
-        <div><dt class="rot">Oficina</dt><dd class="txt">Calle 33A No. 71A – 43<br>Laureles, Medellín</dd><small>Atención únicamente con cita previa. <a href="https://maps.app.goo.gl/oepVBKGpDa2KkF6n8" target="_blank" rel="noopener">Ver la ubicación en el mapa</a></small></div>
+        <div><dt class="rot">Oficina</dt><dd class="txt">Calle 33A No. 71A – 43<br>Laureles, Medellín</dd><small>Atención únicamente con cita previa. <a href="https://maps.app.goo.gl/oepVBKGpDa2KkF6n8" target="_blank" rel="noopener">Abrir en Google Maps</a></small></div>
+        <div class="mapa"><iframe title="Ubicación de la oficina en Laureles, Medellín" src="https://www.google.com/maps?q=Calle+33A+%2371A-43,+Laureles,+Medell%C3%ADn,+Antioquia&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
       </dl>
     </div>
   </div>
@@ -701,13 +854,15 @@ footer b{color:var(--marfil);font-weight:500}
 
 <footer style="border-top:1px solid var(--linea)">
   <div class="pag">
-    <img src="data:image/png;base64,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" alt="Juan Pablo Rincón Cardona Abogados" width="420" height="299">
+    <img src="img/logo.png" alt="Juan Pablo Rincón Abogados" width="420" height="299" loading="lazy">
     <div>
       <p><b>Juan Pablo Rincón Abogados.</b> Calle 33A No. 71A – 43, Laureles, Medellín, Antioquia.</p>
       <p>La información de este sitio es de carácter general y no constituye asesoría jurídica ni crea una relación abogado-cliente. Ningún contenido promete o garantiza un resultado. Los datos personales que usted comparta con la firma se tratan conforme a la Ley 1581 de 2012.</p>
     </div>
   </div>
 </footer>
+
+<a class="wa-flot" id="wa-flot" href="https://wa.me/573161467923" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp a la secretaría"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.3.6 4.5 1.8 6.4L3 29l7-1.8c1.8 1 3.9 1.5 6 1.5 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.6C5.3 10 10.1 5.3 16 5.3S26.7 10 26.7 15.8 21.9 26.4 16 26.4zm5.9-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
 
 <script>
 (function(){
@@ -749,24 +904,15 @@ footer b{color:var(--marfil);font-weight:500}
     animateHero();
   });
 
-  /* ---------- Animación de parallax suave ---------- */
-  function handleParallax(){
-    var scrolled = window.pageYOffset;
-    var parallaxElements = document.querySelectorAll('.inicio::before');
-    parallaxElements.forEach(function(el){
-      var speed = 0.3;
-      el.style.transform = 'translateY(' + (scrolled * speed) + 'px)';
-    });
-  }
-
-  window.addEventListener('scroll', function(){
-    window.requestAnimationFrame(handleParallax);
-  });
   var AREAS = [
     {id:"penal", n:"Penal", t:"Defensa de confianza y representación de víctimas",
      p:"Es el área principal de la firma. Actuamos en el sistema penal acusatorio desde la primera audiencia hasta la segunda instancia, del lado de la defensa o del lado de la víctima.",
-     a:["Defensa en audiencias preliminares, acusación, preparatoria y juicio oral","Representación de víctimas e incidente de reparación integral","Procesos de extinción de dominio","Responsabilidad penal para adolescentes","Recursos y segunda instancia"],
-     l:"Ley 906 de 2004 · Ley 599 de 2000 · Ley 1708 de 2014 · Ley 1098 de 2006"},
+     a:["Defensa en audiencias preliminares, acusación, preparatoria y juicio oral","Preacuerdos y negociaciones con la Fiscalía","Representación de víctimas e incidente de reparación integral","Responsabilidad penal para adolescentes","Recursos y segunda instancia"],
+     l:"Ley 906 de 2004 · Ley 599 de 2000 · Ley 1098 de 2006"},
+    {id:"extincion", n:"Extinción de dominio", t:"Defensa del patrimonio frente al Estado",
+     p:"Representamos a propietarios, poseedores y terceros de buena fe en todas las etapas del proceso, desde las medidas cautelares hasta la sentencia. Es, junto con el penal, el área en que más se concentra la firma.",
+     a:["Control de legalidad de la suspensión del poder dispositivo, el embargo y el secuestro","Oposición, pruebas y alegatos en el juicio","Defensa del tercero de buena fe exenta de culpa","Inmuebles, vehículos, establecimientos de comercio y cuentas","Recursos y segunda instancia"],
+     l:"Ley 1708 de 2014, Código de Extinción de Dominio · Ley 1849 de 2017"},
     {id:"constitucional", n:"Constitucional", t:"Acciones para proteger derechos fundamentales",
      p:"Cuando una entidad o un particular vulnera un derecho fundamental o no responde, estas son las herramientas más rápidas que da la Constitución.",
      a:["Acción de tutela e impugnación del fallo","Derecho de petición y réplica frente a respuestas incompletas","Habeas corpus","Incidente de desacato"],
@@ -860,6 +1006,8 @@ footer b{color:var(--marfil);font-weight:500}
   inC.addEventListener("input",function(){tocado=true;pintar()});
   pintar();setInterval(pintar,60000);
   $("wa-urg").href=WA+"?text="+encodeURIComponent("URGENTE. Hay una persona capturada y necesito hablar con un abogado de la firma.");
+  $("wa-flot").href=WA+"?text="+encodeURIComponent("Buen día. Quisiera agendar una cita con la firma.");
+  $("wa-ed").href=WA+"?text="+encodeURIComponent("Buen día. Quisiera consultar un caso de extinción de dominio.");
   $("wa-prog").href=WA+"?text="+encodeURIComponent("Buen día. Quisiera recibir el portafolio del Programa de Protección Jurídica Integral.");
 
   /* Mensaje para la secretaría */
