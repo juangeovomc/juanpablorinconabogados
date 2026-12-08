@@ -1,0 +1,25 @@
+:root{color-scheme:dark;--fondo:#0a0a0a;--plata:#aeb4bc;--plata-clara:#e1e4e8;--marfil:#f5f5f5;--texto-2:#a3a3a3;--linea:rgba(255,255,255,.08);--linea-fuerte:rgba(255,255,255,.2);--serif:"Cormorant Garamond",Garamond,"Times New Roman",serif;--sans:"Montserrat","Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--fondo);color:var(--marfil);font-family:var(--sans);font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased}
+a{color:var(--plata-clara);text-underline-offset:3px}
+a:hover{color:#fff}
+.barra{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px clamp(18px,4vw,48px);border-bottom:1px solid var(--linea);position:sticky;top:0;background:rgba(10,10,10,.92);backdrop-filter:blur(8px);z-index:2}
+.marca img{display:block;width:74px;height:auto}
+.volver{font-size:12px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--texto-2);border:1px solid var(--linea-fuerte);border-radius:999px;padding:9px 16px;white-space:nowrap}
+.volver:hover{color:var(--marfil);border-color:var(--plata-clara)}
+.doc{max-width:760px;margin:0 auto;padding:56px clamp(18px,5vw,32px) 80px}
+.rot{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--plata);margin:0 0 12px}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(38px,6vw,58px);line-height:1.08;margin:0 0 14px}
+h1 em{color:var(--plata-clara)}
+.fecha{color:var(--texto-2);font-size:14px;margin:0 0 30px}
+h2{font-family:var(--serif);font-weight:500;font-size:clamp(24px,3vw,30px);line-height:1.2;margin:46px 0 12px;scroll-margin-top:90px}
+p,li{color:#d4d6da}
+ul{padding-left:20px}
+li{margin:6px 0}
+b{color:var(--marfil);font-weight:600}
+.indice{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.indice a{font-size:12px;letter-spacing:.06em;text-decoration:none;border:1px solid var(--linea-fuerte);border-radius:999px;padding:7px 14px;color:var(--texto-2)}
+.indice a:hover{color:var(--marfil);border-color:var(--plata-clara)}
+.pie{border-top:1px solid var(--linea);padding:26px clamp(18px,4vw,48px);text-align:center;font-size:13px;color:var(--texto-2)}
+.pie p{color:var(--texto-2);margin:0}
