@@ -395,6 +395,12 @@ h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05;text-wrap:bal
 .resena .autor .nombre{font-weight:500;font-size:14px;color:var(--marfil)}
 .resena .autor .fecha{font-size:11px;color:var(--texto-2)}
 .resena .texto{font-size:14px;color:var(--texto-2);line-height:1.6;font-style:italic}
+.resena .ini{width:44px;height:44px;border-radius:50%;flex:none;display:grid;place-items:center;font-size:13px;font-weight:600;letter-spacing:.06em;color:#0a0a0a;background:linear-gradient(135deg,var(--marfil),var(--plata-clara));transition:transform .3s}
+.resena:hover .ini{transform:scale(1.08)}
+.resenas .resena.extra{display:none}
+.resenas.todas .resena.extra{display:flex;animation:subir .5s ease both}
+.mas-resenas{margin-top:28px;display:inline-flex;width:auto;max-width:100%}
+@keyframes subir{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .resena-google{display:flex;align-items:center;gap:8px;margin-top:8px}
 .resena-google img{height:20px;width:auto}
 .resena-google span{font-size:12px;color:var(--texto-2)}
@@ -797,7 +803,7 @@ footer b{color:var(--marfil);font-weight:500}
       <div class="cifras num">
         <div><b data-n="200" data-pre="+">+200</b><span>Clientes representados<br>a nivel nacional<br>e internacional</span></div>
         <div><b data-n="9">9</b><span>Áreas<br>de práctica</span></div>
-        <div><b data-n="5" data-dec="1">5,0</b><span>★★★★★ en Google<br>más de 70 opiniones</span></div>
+        <div><b data-n="5" data-dec="1">5,0</b><span>★★★★★ en Google<br>73 opiniones</span></div>
       </div>
       <p class="dato">Atención con cita previa, en español e inglés. Calle 33A No. 71A – 43, Laureles, Medellín. <a href="#llegar">Cómo llegar</a></p>
     </div>
@@ -1186,55 +1192,143 @@ footer b{color:var(--marfil);font-weight:500}
     <header>
       <h2>La confianza se construye <em>con resultados.</em></h2>
       <p class="entrada">Estas son algunas de las opiniones que nuestros clientes han dejado en Google, tal como las escribieron.</p>
-      <a class="nota-g" href="https://maps.app.goo.gl/oepVBKGpDa2KkF6n8" target="_blank" rel="noopener"><span class="g">G</span><b>5,0</b><span class="es">★★★★★</span><span>Más de 70 opiniones en Google</span></a>
+      <a class="nota-g" href="https://maps.app.goo.gl/oepVBKGpDa2KkF6n8" target="_blank" rel="noopener"><span class="g">G</span><b>5,0</b><span class="es">★★★★★</span><span>73 opiniones en Google, todas de cinco estrellas</span></a>
     </header>
-    <div class="resenas">
-      <article class="resena fade-in" style="animation-delay: 0.1s">
-        <div class="estrellas">★★★★★</div>
+    <div class="resenas" id="lista-resenas">
+      <article class="resena">
+        <div class="estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
+        <p class="texto">Los mejores profesionales en el gremio</p>
+        <div class="autor">
+          <span class="ini" aria-hidden="true">FC</span>
+          <div class="info">
+            <span class="nombre">Fabio C.</span>
+            <span class="fecha">Diciembre de 2026 · Google</span>
+          </div>
+        </div>
+      </article>
+      <article class="resena">
+        <div class="estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
+        <p class="texto">El servicio que presta el Dr. Juan Pablo de la proteccion de la propiedad privada frente a una construccion colindante es excelente. Tiene conocimiento sobre el tema, asesora muy bien, siempre está dispuesto a resolver dudas y responde rápidamente. Además, esta siempre disponible. Muy recomendado y muy agradecida</p>
+        <div class="autor">
+          <span class="ini" aria-hidden="true">LG</span>
+          <div class="info">
+            <span class="nombre">Luisa G.</span>
+            <span class="fecha">Diciembre de 2026 · Google</span>
+          </div>
+        </div>
+      </article>
+      <article class="resena">
+        <div class="estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
         <p class="texto">Excelente atención y solución de parte del abogado Juan Pablo Rincón y su equipo de trabajo. Agradezco grandemente la solución brindada. Dios los bendiga🙏</p>
         <div class="autor">
-          <img loading="lazy" width="48" height="48" src="https://ui-avatars.com/api/?name=Fernanda+R&background=C0C5CC&color=f5f5f5&size=96" alt="Fernanda R.">
+          <span class="ini" aria-hidden="true">FR</span>
           <div class="info">
             <span class="nombre">Fernanda R.</span>
-            <span class="fecha">Diciembre de 2026</span>
+            <span class="fecha">Diciembre de 2026 · Google</span>
           </div>
         </div>
-        <div class="resena-google">
-          <img loading="lazy" width="20" height="20" src="https://www.google.com/favicon.ico" alt="">
-          <span>Google Maps</span>
-        </div>
       </article>
-      <article class="resena fade-in" style="animation-delay: 0.2s">
-        <div class="estrellas">★★★★★</div>
+      <article class="resena">
+        <div class="estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
         <p class="texto">Muy agradecida con el trabajo del doctor Juan Pablo Rincon y su equipo de trabajo, desde el primer día me brindaron confianza y profesionalismo. Me brindaron la solución que esperaba. Gracias por su empeño, súper recomendado ✨🤞🏽</p>
         <div class="autor">
-          <img loading="lazy" width="48" height="48" src="https://ui-avatars.com/api/?name=Nally+P&background=C0C5CC&color=f5f5f5&size=96" alt="Nally P.">
+          <span class="ini" aria-hidden="true">NP</span>
           <div class="info">
             <span class="nombre">Nally P.</span>
-            <span class="fecha">Diciembre de 2026</span>
+            <span class="fecha">Diciembre de 2026 · Google</span>
           </div>
-        </div>
-        <div class="resena-google">
-          <img loading="lazy" width="20" height="20" src="https://www.google.com/favicon.ico" alt="">
-          <span>Google Maps</span>
         </div>
       </article>
-      <article class="resena fade-in" style="animation-delay: 0.3s">
-        <div class="estrellas">★★★★★</div>
+      <article class="resena">
+        <div class="estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
         <p class="texto">Es un excelente abogado, muy profesional, atento y comprometido. Se toma el tiempo de escuchar, explicar las cosas con claridad y buscar siempre la mejor solución. Da mucha tranquilidad contar con alguien de tanta confianza. Gracias Juan por tu acompañamiento!</p>
         <div class="autor">
-          <img loading="lazy" width="48" height="48" src="https://ui-avatars.com/api/?name=Paula+G&background=C0C5CC&color=f5f5f5&size=96" alt="Paula G.">
+          <span class="ini" aria-hidden="true">PG</span>
           <div class="info">
             <span class="nombre">Paula G.</span>
-            <span class="fecha">Diciembre de 2026</span>
+            <span class="fecha">Diciembre de 2026 · Google</span>
           </div>
         </div>
-        <div class="resena-google">
-          <img loading="lazy" width="20" height="20" src="https://www.google.com/favicon.ico" alt="">
-          <span>Google Maps</span>
+      </article>
+      <article class="resena">
+        <div class="estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
+        <p class="texto">Nuestro más sincero agradecimiento a los abogados Juan Pablo Rincón y Santiago Escobar por su excelente acompañamiento. Destacamos su gran profesionalismo, carisma, calidad humana y compromiso, cualidades que nos han brindado confianza y tranquilidad . Más que excelentes profesionales, son personas que marcan la diferencia. Estamos profundamente agradecidos y los recomendamos con total confianza.<br>En momentos de desesperación buscando profesionales honestos encontramos a los abogados juan Pablo y santiago los cuales nos brindaron la tranquilidad pues estudiaron nuestro caso para que se haga justicia, aplaudo su calidad humana y solo tengo gratitud porque Dios los ha puesto en mi camino... se quedan cortas las palabras...</p>
+        <div class="autor">
+          <span class="ini" aria-hidden="true">ML</span>
+          <div class="info">
+            <span class="nombre">Marilyn L.</span>
+            <span class="fecha">Noviembre de 2026 · Google</span>
+          </div>
+        </div>
+      </article>
+      <article class="resena extra">
+        <div class="estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
+        <p class="texto">Que duro Juan y su equipo, muy ágiles en los procesos. 100% recomendado</p>
+        <div class="autor">
+          <span class="ini" aria-hidden="true">MP</span>
+          <div class="info">
+            <span class="nombre">Mateo P.</span>
+            <span class="fecha">Noviembre de 2026 · Google</span>
+          </div>
+        </div>
+      </article>
+      <article class="resena extra">
+        <div class="estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
+        <p class="texto">Muy agradecida con el trabajo del doctor Juan Pablo Rincon y su equipo hasta ahora, desde el día 1 me brindaron esa confianza, esperanza y profesionalismo que siempre busqué, en cada paso que dan frente a este proceso quedo impresionada de su dedicación 🙏🏽Dios los bendiga</p>
+        <div class="autor">
+          <span class="ini" aria-hidden="true">MV</span>
+          <div class="info">
+            <span class="nombre">Melissa V.</span>
+            <span class="fecha">Noviembre de 2026 · Google</span>
+          </div>
+        </div>
+      </article>
+      <article class="resena extra">
+        <div class="estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
+        <p class="texto">Una asesoría muy clara y transparente!</p>
+        <div class="autor">
+          <span class="ini" aria-hidden="true">VB</span>
+          <div class="info">
+            <span class="nombre">Víctor B.</span>
+            <span class="fecha">Noviembre de 2026 · Google</span>
+          </div>
+        </div>
+      </article>
+      <article class="resena extra">
+        <div class="estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
+        <p class="texto">Asesoría continua de grandes profesionales, muy recomendado porque en lo personal todo me ha salido como me lo habían comentado. Gracias juan y todo su grupo.</p>
+        <div class="autor">
+          <span class="ini" aria-hidden="true">AO</span>
+          <div class="info">
+            <span class="nombre">Andrés Felipe O.</span>
+            <span class="fecha">Noviembre de 2026 · Google</span>
+          </div>
+        </div>
+      </article>
+      <article class="resena extra">
+        <div class="estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
+        <p class="texto">Excelente abogado, demasiado profesional que realiza un asesoramiento efectivo de acuerdo al caso abordado, muy recomendado.</p>
+        <div class="autor">
+          <span class="ini" aria-hidden="true">PP</span>
+          <div class="info">
+            <span class="nombre">Paola P.</span>
+            <span class="fecha">Octubre de 2026 · Google</span>
+          </div>
+        </div>
+      </article>
+      <article class="resena extra">
+        <div class="estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
+        <p class="texto">Es un excelente profesional, habla con propiedad y aparte se destaca por su parte humana, muy recomendado</p>
+        <div class="autor">
+          <span class="ini" aria-hidden="true">JM</span>
+          <div class="info">
+            <span class="nombre">James M.</span>
+            <span class="fecha">Octubre de 2026 · Google</span>
+          </div>
         </div>
       </article>
     </div>
+    <button type="button" class="btn sec mas-resenas" id="mas-resenas" aria-expanded="false">Ver más opiniones <span class="fl" aria-hidden="true">↓</span></button>
     <div style="margin-top:32px;display:flex;flex-wrap:wrap;gap:12px">
       <a class="btn sec" href="https://maps.app.goo.gl/oepVBKGpDa2KkF6n8" target="_blank" rel="noopener">Ver todas las reseñas en Google <span class="fl" aria-hidden="true">→</span></a>
       <a class="btn sec" href="https://g.page/r/CQ7LR5u45wuyEBM/review" target="_blank" rel="noopener">¿Ya fue nuestro cliente? Déjenos su opinión <span class="fl" aria-hidden="true">→</span></a>
@@ -1485,6 +1579,7 @@ footer b{color:var(--marfil);font-weight:500}
   $("wa-prog").href=WA+"?text="+encodeURIComponent("Buen día. Quisiera recibir el portafolio del Programa de Protección Jurídica Integral.");
 
 
+  (function(){var b=$("mas-resenas"),l=$("lista-resenas");if(!b||!l)return;b.addEventListener("click",function(){var on=l.classList.toggle("todas");b.setAttribute("aria-expanded",on);b.firstChild.nodeValue=on?"Ver menos ":"Ver más opiniones ";b.querySelector(".fl").textContent=on?"↑":"↓";if(!on)l.scrollIntoView({behavior:"smooth",block:"start"})})})();
   /* Mapa de presencia */
   (function(){
     var lista=$("lugares"), tip=$("mapa-tip"); if(!lista) return;
